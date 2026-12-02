@@ -33,9 +33,9 @@ export default function Legal({ lang = 'fr', type = 'mentions' }) {
               <>
                 <h2 className="h3">Confidentialité</h2>
                 <h2 className="h4 mt-4">Données collectées</h2>
-                <p>Le formulaire de devis collecte votre nom, e-mail, téléphone/WhatsApp, type de projet, délai, budget et description. Ces données sont utilisées uniquement pour répondre à votre demande.</p>
+                <p>Le formulaire de devis collecte votre nom, e-mail, téléphone/WhatsApp, type de projet, délai, budget et description. Les demandes sont traitées par Netlify Forms, notre prestataire, puis transmises à NexaWeb Mali pour répondre à votre demande.</p>
                 <h2 className="h4 mt-4">Usage et conservation</h2>
-                <p>Les données sont conservées le temps nécessaire au traitement de votre demande et à la relation commerciale. Elles ne sont pas vendues ni partagées avec des tiers.</p>
+                <p>Les données sont conservées le temps nécessaire au traitement de votre demande et à la relation commerciale. Elles ne sont pas vendues ni partagées avec des tiers autres que Netlify, notre prestataire d’hébergement et de traitement des formulaires.</p>
                 <h2 className="h4 mt-4">Vos droits</h2>
                 <p>Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à aboubacrinebah@nexawebmali.com.</p>
                 <h2 className="h4 mt-4">Cookies</h2>

@@ -82,6 +82,8 @@ Configuration définie dans [netlify.toml](netlify.toml) :
 
 Le dépôt contient également [ci.yml](.github/workflows/ci.yml), qui vérifie les tests et le build lors des push sur `main` et des pull requests.
 
+Le formulaire de contact est traité par Netlify Forms. Pour recevoir les demandes par e-mail, activez une notification de formulaire dans les paramètres Netlify et choisissez l’adresse destinataire.
+
 ## Variables d’environnement
 
 Copiez [.env.example](react-migration/.env.example) vers `.env.local` pour le développement local :

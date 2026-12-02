@@ -14,8 +14,13 @@ export default function Contact({ lang = 'fr' }) {
   const [sent, setSent] = useState(false);
   const [waUrl, setWaUrl] = useState('#');
   const [validated, setValidated] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState(false);
 
-  const onChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
+  const onChange = (e) => {
+    setForm({ ...form, [e.target.name]: e.target.value });
+    setSubmitError(false);
+  };
 
   const isValidEmail = (email) => EMAIL_PATTERN.test(email.trim());
   const isValidStep = () => {
@@ -32,7 +37,7 @@ export default function Contact({ lang = 'fr' }) {
   };
   const back = () => setStep((s) => Math.max(s - 1, 0));
 
-  const onSubmit = (e) => {
+  const onSubmit = async (e) => {
     e.preventDefault();
     setValidated(true);
     if (form.website) return; // honeypot
@@ -56,8 +61,37 @@ export default function Contact({ lang = 'fr' }) {
     ];
     if (entreprise) details.push(['Entreprise / organisation', entreprise]);
     const message = ['Bonjour NexaWeb Mali, je souhaite demander un devis.', ...details.map(([l, t]) => `${l} : ${t}`)].join('\n');
-    setWaUrl(whatsappLink(message));
-    setSent(true);
+
+    const submission = new URLSearchParams({
+      'form-name': 'contact',
+      nom,
+      email,
+      tel: telephone,
+      entreprise,
+      type,
+      delai,
+      budget,
+      message: messageText,
+      website: form.website,
+    });
+
+    setSubmitting(true);
+    setSubmitError(false);
+    try {
+      const response = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: submission.toString(),
+      });
+      if (!response.ok) throw new Error(`Netlify Forms returned ${response.status}`);
+      setWaUrl(whatsappLink(message));
+      setSent(true);
+    } catch (error) {
+      console.error('Impossible d’envoyer la demande via Netlify Forms.', error);
+      setSubmitError(true);
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -72,7 +106,17 @@ export default function Contact({ lang = 'fr' }) {
         <div className="row g-4">
           <div className="col-lg-7">
         {!sent ? (
-          <form onSubmit={onSubmit} className="mt-4" noValidate>
+          <form
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="website"
+            onSubmit={onSubmit}
+            className="mt-4"
+            noValidate
+            aria-busy={submitting}
+          >
+            <input type="hidden" name="form-name" value="contact" />
             <input type="text" name="website" value={form.website} onChange={onChange} style={{ display: 'none' }} tabIndex={-1} autoComplete="off" aria-hidden="true" />
             <p className="text-muted">Étape {step + 1} sur {STEPS.length} : {STEPS[step]}</p>
             <div hidden={step !== 0}>
@@ -122,15 +166,16 @@ export default function Contact({ lang = 'fr' }) {
                 <input id="entreprise" name="entreprise" className="form-control" maxLength="150" value={form.entreprise} onChange={onChange} />
               </div>
             </div>
+            {submitError && <p className="text-danger" role="alert">L’envoi a échoué. Vérifiez votre connexion, puis réessayez.</p>}
             <div className="d-flex gap-2">
               {step > 0 && <button type="button" className="btn btn-secondary" onClick={back}>Retour</button>}
               {step < STEPS.length - 1 && <button type="button" className="btn btn-nx" onClick={next}>Suivant</button>}
-              {step === STEPS.length - 1 && <button type="submit" className="btn btn-nx">Envoyer la demande</button>}
+              {step === STEPS.length - 1 && <button type="submit" className="btn btn-nx" disabled={submitting}>{submitting ? 'Envoi en cours…' : 'Envoyer la demande'}</button>}
             </div>
           </form>
         ) : (
-          <div className="mt-4">
-            <p>Votre demande est prête. Envoyez-la via WhatsApp :</p>
+          <div className="mt-4" role="status">
+            <p>Votre demande a bien été transmise. Pour échanger rapidement, vous pouvez également nous écrire via WhatsApp :</p>
             <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-success">
               <i className="bi bi-whatsapp me-2"></i>Écrire sur WhatsApp
             </a>

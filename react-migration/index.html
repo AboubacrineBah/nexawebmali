@@ -49,6 +49,18 @@
 </head>
 
 <body>
+  <form name="contact" method="POST" data-netlify="true" netlify-honeypot="website" hidden>
+    <input type="hidden" name="form-name" value="contact" />
+    <input type="text" name="nom" />
+    <input type="email" name="email" />
+    <input type="text" name="tel" />
+    <input type="text" name="entreprise" />
+    <input type="text" name="type" />
+    <input type="text" name="delai" />
+    <input type="text" name="budget" />
+    <textarea name="message"></textarea>
+    <input type="text" name="website" />
+  </form>
   <div id="root"></div>
   <script type="module" src="/src/main.jsx"></script>
 </body>
