@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
 import Layout from '../components/Layout.jsx';
 
 export default function Services({ lang = 'fr' }) {
@@ -28,7 +29,7 @@ export default function Services({ lang = 'fr' }) {
                 <li className="list-group-item"><b>Technologies :</b> WordPress · WooCommerce · HTML5 · CSS3 · Bootstrap · Laravel.</li>
                 <li className="list-group-item"><b>Tarifs :</b> sur cahier des charges.</li>
               </ul>
-              <a className="btn btn-nx mt-2" href="#/contact">Demander un devis</a>
+              <Link className="btn btn-nx mt-2" to="/contact">Demander un devis</Link>
             </div>
           </div>
           <hr />
@@ -44,7 +45,7 @@ export default function Services({ lang = 'fr' }) {
                 <li className="list-group-item"><b>Technologies :</b> React · JavaScript · PHP · MySQL · Laravel.</li>
                 <li className="list-group-item"><b>Tarifs :</b> Au taux journalier ou sur cahier des charges.</li>
               </ul>
-              <a className="btn btn-nx mt-2" href="#/contact">Demander un devis</a>
+              <Link className="btn btn-nx mt-2" to="/contact">Demander un devis</Link>
             </div>
             <div className="col-lg-5">
               <div className="nx-ico mb-3" aria-hidden="true">{'{ }'}</div>
@@ -67,7 +68,7 @@ export default function Services({ lang = 'fr' }) {
                 <li className="list-group-item"><b>Technologies :</b> WordPress · PHP · MySQL.</li>
                 <li className="list-group-item"><b>Tarifs :</b> Abonnement mensuel : au taux journalier. Dépannage ponctuel et audits : facturés au taux journalier ou à l’heure.</li>
               </ul>
-              <a className="btn btn-nx mt-2" href="#/contact">Demander un devis</a>
+              <Link className="btn btn-nx mt-2" to="/contact">Demander un devis</Link>
             </div>
           </div>
         </div>

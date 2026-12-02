@@ -57,7 +57,7 @@ export default function Realisations({ lang = 'fr' }) {
                   <article className="nx-card h-100 overflow-hidden">
                     {img && (
                       <div className="ratio" style={{ '--bs-aspect-ratio': '62.5%' }}>
-                        <img className="w-100 h-100 object-fit-cover" src={`${BASE}${encodeURI(img)}`} alt={p.title} loading="lazy" />
+                        <img className="w-100 h-100 object-fit-cover" src={`${BASE}${encodeURI(img)}`} alt={p.title} loading="lazy" decoding="async" />
                       </div>
                     )}
                     <div className="p-4">
@@ -101,7 +101,7 @@ export default function Realisations({ lang = 'fr' }) {
                   <div className="modal-body">
                     {IMG_MAP[preview.slug] && (
                       <div className="ratio mb-3" style={{ '--bs-aspect-ratio': '62.5%' }}>
-                        <img className="w-100 h-100 object-fit-cover rounded" src={`${BASE}${IMG_MAP[preview.slug]}`} alt={preview.title} />
+                        <img className="w-100 h-100 object-fit-cover rounded" src={`${BASE}${IMG_MAP[preview.slug]}`} alt={preview.title} loading="lazy" decoding="async" />
                       </div>
                     )}
                     <p>{preview.desc}</p>

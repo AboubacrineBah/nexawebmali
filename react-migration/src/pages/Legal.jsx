@@ -19,7 +19,7 @@ export default function Legal({ lang = 'fr', type = 'mentions' }) {
                 <h2 className="h4 mt-4" id="editeur">Éditeur</h2>
                 <p>NexaWeb Mali, M. BAH Aboubacrine, Bamako, Mali.</p>
                 <h2 className="h4 mt-4" id="hebergeur">Hébergeur</h2>
-                <p>GitHub Pages</p>
+                <p>Netlify</p>
                 <h2 className="h4 mt-4" id="lien">Lien du site web</h2>
                 <p><a className="link-primary" href="https://www.nexawebmali.com">www.nexawebmali.com</a></p>
                 <h2 className="h4 mt-4" id="propriete">Propriété intellectuelle</h2>
@@ -48,7 +48,7 @@ export default function Legal({ lang = 'fr', type = 'mentions' }) {
             <div className="nx-card p-4">
               <h3 className="h5">Stack technologique</h3>
               <p>React, Vite, Bootstrap 5, JavaScript (ES6+), Vitest, React Router, i18next, Sass.</p>
-              <p className="small text-muted mb-0">Hébergement : GitHub Pages.</p>
+              <p className="small text-muted mb-0">Hébergement : Netlify.</p>
             </div>
           </div>
         </div>

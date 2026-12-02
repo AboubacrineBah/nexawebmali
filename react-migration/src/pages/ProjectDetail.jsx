@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useParams, Navigate, Link } from 'react-router-dom';
 import Layout from '../components/Layout.jsx';
 import { PROJECTS } from '../data/projects.js';
@@ -10,8 +10,11 @@ export default function ProjectDetail({ lang }) {
   const l = lang || (params.lang && ['fr','en','bm','zh','ru'].includes(params.lang) ? params.lang : 'fr');
   const slug = params.slug;
   const project = PROJECTS.find((p) => p.slug === slug);
-  if (!project) return <Navigate to="/" replace />;
   const [slide, setSlide] = useState(0);
+  useEffect(() => {
+    if (project) document.title = `${project.title} | Réalisations NexaWeb Mali`;
+  }, [project]);
+  if (!project) return <Navigate to="/" replace />;
   const gallery = project.gallery || [];
   return (
     <Layout lang={l}>
@@ -27,7 +30,7 @@ export default function ProjectDetail({ lang }) {
             <div className="col-lg-7">
               {project.image && (
                 <div className="ratio mb-4" style={{ '--bs-aspect-ratio': '62.5%' }}>
-                  <img className="w-100 h-100 object-fit-cover rounded" src={`${BASE}${encodeURI(project.image)}`} alt={project.title} loading="lazy" />
+                  <img className="w-100 h-100 object-fit-cover rounded" src={`${BASE}${encodeURI(project.image)}`} alt={project.title} loading="lazy" decoding="async" />
                 </div>
               )}
               <h2>Étude de cas</h2>
@@ -46,7 +49,7 @@ export default function ProjectDetail({ lang }) {
                       {gallery.map((img, i) => (
                         <div key={i} className={`carousel-item ${i === slide ? 'active' : ''}`}>
                           <div className="ratio nx-shot rounded-4" style={{ '--bs-aspect-ratio': '62.5%' }}>
-                            <img className="w-100 h-100 object-fit-contain" src={`${BASE}${encodeURI(img)}`} alt={`${project.title} ${i + 1}`} loading="lazy" />
+                            <img className="w-100 h-100 object-fit-contain" src={`${BASE}${encodeURI(img)}`} alt={`${project.title} ${i + 1}`} loading="lazy" decoding="async" />
                           </div>
                         </div>
                       ))}

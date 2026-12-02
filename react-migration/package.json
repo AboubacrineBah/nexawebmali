@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "npm run optimize:images",
+    "optimize:images": "node scripts/optimize-images.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest",
@@ -24,6 +26,7 @@
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.1.0",
     "@vitejs/plugin-react": "^4.3.4",
+    "@vitest/coverage-v8": "^5.1.2",
     "jsdom": "^25.0.1",
     "sass": "^1.108.2",
     "sharp": "^0.35.5",

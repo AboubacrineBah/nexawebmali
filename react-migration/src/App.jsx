@@ -1,5 +1,5 @@
-import { HashRouter, Routes, Route, useParams } from 'react-router-dom';
-import { lazy, Suspense } from 'react';
+import { BrowserRouter, Routes, Route, useParams, useLocation } from 'react-router-dom';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import Layout from './components/Layout.jsx';
 
 const Home = lazy(() => import('./pages/Home.jsx'));
@@ -29,9 +29,100 @@ function Page() {
   return <NotFound lang={l} />;
 }
 
-export default function App() {
+function PageMetadata() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const path = location.pathname;
+    const metadata = {
+      '/': ['NexaWeb Mali — Développeur web à Bamako | WordPress, React, PHP', 'NexaWeb Mali conçoit des sites WordPress, boutiques e-commerce et applications web sur mesure à Bamako.'],
+      '/services': ['Services web WordPress, React et PHP | NexaWeb Mali', 'Découvrez nos offres de sites vitrines, applications web sur mesure et maintenance web à Bamako.'],
+      '/realisations': ['Réalisations web | NexaWeb Mali', 'Découvrez les projets web, applications et solutions digitales réalisés ou démontrés par NexaWeb Mali.'],
+      '/a-propos': ['À propos de NexaWeb Mali | Studio web à Bamako', 'Découvrez NexaWeb Mali, son fondateur, sa vision et ses engagements pour le développement web au Mali.'],
+      '/contact': ['Demander un devis web | NexaWeb Mali', 'Présentez votre projet à NexaWeb Mali et obtenez un devis pour votre site ou application.'],
+      '/mentions-legales': ['Mentions légales | NexaWeb Mali', 'Informations légales concernant NexaWeb Mali.'],
+      '/confidentialite': ['Politique de confidentialité | NexaWeb Mali', 'Informations sur les données collectées et utilisées par NexaWeb Mali.'],
+    };
+    const [title, description] = metadata[path] || [
+      'Page | NexaWeb Mali',
+      'NexaWeb Mali conçoit des solutions web modernes à Bamako.',
+    ];
+
+    document.title = title;
+    document.documentElement.lang = 'fr';
+
+    const setMeta = (selector, attribute, value) => {
+      let element = document.head.querySelector(selector);
+      if (!element) {
+        element = document.createElement('meta');
+        element.setAttribute(attribute === 'name' ? 'name' : 'property', attribute);
+        document.head.appendChild(element);
+      }
+      element.setAttribute('content', value);
+    };
+
+    setMeta('meta[name="description"]', 'name', description);
+    setMeta('meta[property="og:title"]', 'property', title);
+    setMeta('meta[property="og:description"]', 'property', description);
+    setMeta('meta[property="og:url"]', 'property', `https://nexawebmali.com${path}`);
+
+    let canonical = document.head.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute('href', `https://nexawebmali.com${path}`);
+  }, [location.pathname]);
+
+  return null;
+}
+
+function AppContent() {
+  const [maintenanceEnabled, setMaintenanceEnabled] = useState(null);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    const loadMaintenanceConfig = async () => {
+      try {
+        if (!globalThis.fetch) {
+          if (!cancelled) setMaintenanceEnabled(false);
+          return;
+        }
+        const response = await fetch(`${import.meta.env.BASE_URL}maintenance.json`, { cache: 'no-store' });
+        if (!response.ok) {
+          if (!cancelled) setMaintenanceEnabled(false);
+          return;
+        }
+        const config = await response.json();
+        if (!cancelled) setMaintenanceEnabled(config?.enabled === true);
+      } catch {
+        if (!cancelled) setMaintenanceEnabled(false);
+      }
+    };
+
+    loadMaintenanceConfig();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  if (maintenanceEnabled === null) {
+    return <div className="container py-5" role="status">Chargement…</div>;
+  }
+
+  if (maintenanceEnabled) {
+    return (
+      <Suspense fallback={<div className="container py-5" role="status">Chargement…</div>}>
+        <Maintenance />
+      </Suspense>
+    );
+  }
+
   return (
-    <HashRouter>
+    <>
+      <PageMetadata />
       <Suspense fallback={<div className="container py-5">Chargement…</div>}>
         <Routes>
           <Route path="/" element={<Home lang="fr" />} />
@@ -47,6 +138,14 @@ export default function App() {
           <Route path="*" element={<NotFound lang="fr" />} />
         </Routes>
       </Suspense>
-    </HashRouter>
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppContent />
+    </BrowserRouter>
   );
 }

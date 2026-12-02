@@ -27,9 +27,9 @@ export default function Footer() {
           <div className="col-6 col-lg-3">
             <h2>Services</h2>
             <ul className="list-unstyled">
-              <li><a href="#/services#build">BUILD</a></li>
-              <li><a href="#/services#advanced">ADVANCED</a></li>
-              <li><a href="#/services#run">RUN</a></li>
+              <li><Link to="/services#build">BUILD</Link></li>
+              <li><Link to="/services#advanced">ADVANCED</Link></li>
+              <li><Link to="/services#run">RUN</Link></li>
             </ul>
           </div>
           <div className="col-lg-3">

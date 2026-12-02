@@ -1,4 +1,4 @@
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
 const LANGS = ['fr', 'en', 'bm', 'zh', 'ru'];
@@ -6,6 +6,7 @@ const LANGS = ['fr', 'en', 'bm', 'zh', 'ru'];
 export default function Navbar({ lang = 'fr' }) {
   const { t, i18n } = useTranslation();
   const location = useLocation();
+  const navigate = useNavigate();
   return (
     <nav className="navbar navbar-expand-lg fixed-top nx-navbar" data-bs-theme="dark" aria-label="Navigation principale">
       <div className="container">
@@ -35,7 +36,7 @@ export default function Navbar({ lang = 'fr' }) {
             const target = e.target.value;
             const path = location.pathname.replace(/^\/(fr|en|bm|zh|ru)\//, '/').replace(/^\/(fr|en|bm|zh|ru)$/, '/');
             const prefix = target === 'fr' ? '' : `/${target}`;
-            window.location.hash = `#${prefix}${path === '/' ? '' : path}`;
+            navigate(`${prefix}${path === '/' ? '' : path}`);
             i18n.changeLanguage(target);
           }}>
             {LANGS.map((l) => <option key={l} value={l}>{l.toUpperCase()}</option>)}

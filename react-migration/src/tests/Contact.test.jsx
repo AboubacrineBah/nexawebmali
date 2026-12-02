@@ -40,3 +40,17 @@ test('Contact: honeypot bloque la soumission', () => {
   fireEvent.click(screen.getByText(/Envoyer la demande/i));
   expect(screen.queryByText(/Écrire sur WhatsApp/i)).not.toBeInTheDocument();
 });
+
+test('Contact: refuse une adresse e-mail invalide', () => {
+  wrap(<Contact />);
+  fireEvent.change(screen.getByLabelText(/Type de projet/i), { target: { value: 'site' } });
+  fireEvent.click(screen.getByText(/Suivant/i));
+  fireEvent.change(screen.getByLabelText(/Description/i), { target: { value: 'Mon projet' } });
+  fireEvent.click(screen.getByText(/Suivant/i));
+  fireEvent.change(screen.getByLabelText(/^Nom$/i), { target: { value: 'Jean' } });
+  fireEvent.change(screen.getByLabelText(/E-mail/i), { target: { value: 'jean@invalide' } });
+  fireEvent.click(screen.getByText(/Envoyer la demande/i));
+
+  expect(screen.getByText(/Adresse e-mail invalide/i)).toBeInTheDocument();
+  expect(screen.queryByText(/Écrire sur WhatsApp/i)).not.toBeInTheDocument();
+});

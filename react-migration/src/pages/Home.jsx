@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
 import Layout from '../components/Layout.jsx';
 import { SERVICES } from '../data/services.js';
 import { PROJECTS } from '../data/projects.js';
@@ -20,8 +21,8 @@ export default function Home({ lang = 'fr' }) {
               esthétiques et évolutives pour les entreprises, entrepreneurs et organisations.
             </p>
             <div className="d-grid d-sm-flex gap-2">
-              <a className="btn btn-nx btn-lg" href="#/contact">Demander un devis</a>
-              <a className="btn btn-outline-light btn-lg" href="#/realisations">Voir les réalisations</a>
+              <Link className="btn btn-nx btn-lg" to="/contact">Demander un devis</Link>
+              <Link className="btn btn-outline-light btn-lg" to="/realisations">Voir les réalisations</Link>
             </div>
           </div>
         </div>
@@ -54,7 +55,7 @@ export default function Home({ lang = 'fr' }) {
                 <div className="nx-ico mb-3" aria-hidden="true">/</div>
                 <h3>Pôle BUILD</h3>
                 <p>Sites vitrines et boutiques en ligne WordPress, rapides, clairs et faciles à gérer.</p>
-                <a href="#/services">Voir le pôle</a>
+                <Link to="/services">Voir le pôle</Link>
               </div>
             </div>
             <div className="col-md-6 col-lg-4">
@@ -62,7 +63,7 @@ export default function Home({ lang = 'fr' }) {
                 <div className="nx-ico mb-3" aria-hidden="true">{'{ }'}</div>
                 <h3>Pôle ADVANCED</h3>
                 <p>Applications métiers et interfaces dynamiques sur mesure, avec React et PHP.</p>
-                <a href="#/services">Voir le pôle</a>
+                <Link to="/services">Voir le pôle</Link>
               </div>
             </div>
             <div className="col-md-6 col-lg-4">
@@ -70,7 +71,7 @@ export default function Home({ lang = 'fr' }) {
                 <div className="nx-ico mb-3" aria-hidden="true">↻</div>
                 <h3>Pôle RUN</h3>
                 <p>Sécurité, performances, sauvegardes et dépannage pour que votre site reste en forme.</p>
-                <a href="#/services">Voir le pôle</a>
+                <Link to="/services">Voir le pôle</Link>
               </div>
             </div>
           </div>
@@ -93,7 +94,7 @@ export default function Home({ lang = 'fr' }) {
                   <article className="nx-card h-100 overflow-hidden">
                     {img && (
                       <div className="ratio" style={{ '--bs-aspect-ratio': '62.5%' }}>
-                        <img className="w-100 h-100 object-fit-cover" src={`${BASE}${encodeURI(img)}`} alt={p.title} loading="eager" fetchpriority="high" />
+                        <img className="w-100 h-100 object-fit-cover" src={`${BASE}${encodeURI(img)}`} alt={p.title} loading="lazy" decoding="async" />
                       </div>
                     )}
                     <div className="p-4">
@@ -101,7 +102,7 @@ export default function Home({ lang = 'fr' }) {
                       <h3 className="h5">{p.title}</h3>
                       <p>{p.desc}</p>
                       <p>{p.tags.map((t) => <span key={t} className="badge text-bg-light border me-1">{t}</span>)}</p>
-                      <a href={`#/realisations/${p.slug}`} className="btn btn-sm btn-outline-nx">Lire l’étude de cas</a>
+                      <Link to={`/realisations/${p.slug}`} className="btn btn-sm btn-outline-nx">Lire l’étude de cas</Link>
                     </div>
                   </article>
                 </div>
@@ -109,7 +110,7 @@ export default function Home({ lang = 'fr' }) {
             })}
           </div>
           <div className="mt-4">
-            <a className="btn btn-nx" href="#/realisations">Voir toutes les réalisations</a>
+            <Link className="btn btn-nx" to="/realisations">Voir toutes les réalisations</Link>
           </div>
         </div>
       </section>
@@ -121,7 +122,7 @@ export default function Home({ lang = 'fr' }) {
                 <h2>Parlons de votre projet</h2>
                 <p className="nx-muted">Un devis clair, un interlocuteur unique, des coûts annoncés à l'avance.</p>
                 <div className="d-flex flex-wrap gap-3 mt-3">
-                  <a className="btn btn-nx btn-lg" href="#/contact">Demander un devis</a>
+                  <Link className="btn btn-nx btn-lg" to="/contact">Demander un devis</Link>
                   <a className="btn btn-outline-nx btn-lg" href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener noreferrer">
                     <i className="bi bi-whatsapp me-2"></i>WhatsApp
                   </a>

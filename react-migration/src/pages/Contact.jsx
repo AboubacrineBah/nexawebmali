@@ -4,6 +4,8 @@ import Layout from '../components/Layout.jsx';
 import { SITE, whatsappLink } from '../data/site.js';
 
 const STEPS = ['Votre projet', 'Votre besoin', 'Vos coordonnées'];
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const cleanText = (value) => value.trim().replace(/\r?\n/g, ' ').replace(/\s+/g, ' ');
 
 export default function Contact({ lang = 'fr' }) {
   const { t } = useTranslation();
@@ -15,11 +17,16 @@ export default function Contact({ lang = 'fr' }) {
 
   const onChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
 
+  const isValidEmail = (email) => EMAIL_PATTERN.test(email.trim());
+  const isValidStep = () => {
+    if (step === 0) return Boolean(form.type);
+    if (step === 1) return Boolean(form.message.trim());
+    return Boolean(form.nom.trim()) && isValidEmail(form.email);
+  };
+
   const next = () => {
     setValidated(true);
-    const stepFields = step === 0 ? ['type'] : step === 1 ? ['message'] : ['nom', 'email'];
-    const invalid = stepFields.some((f) => !form[f]);
-    if (invalid) return;
+    if (!isValidStep()) return;
     setValidated(false);
     setStep((s) => Math.min(s + 1, STEPS.length - 1));
   };
@@ -27,18 +34,27 @@ export default function Contact({ lang = 'fr' }) {
 
   const onSubmit = (e) => {
     e.preventDefault();
+    setValidated(true);
     if (form.website) return; // honeypot
-    if (!form.nom || !form.email || !form.message) return;
+    if (!form.nom.trim() || !isValidEmail(form.email) || !form.message.trim()) return;
+    const nom = cleanText(form.nom);
+    const email = form.email.trim();
+    const telephone = cleanText(form.tel);
+    const entreprise = cleanText(form.entreprise);
+    const type = cleanText(form.type);
+    const delai = cleanText(form.delai);
+    const budget = cleanText(form.budget);
+    const messageText = cleanText(form.message);
     const details = [
-      ['Type de projet', form.type],
-      ['Délai souhaité', form.delai],
-      ['Budget indicatif', form.budget || 'À discuter'],
-      ['Description', form.message],
-      ['Nom', form.nom],
-      ['E-mail', form.email],
-      ['Téléphone / WhatsApp', form.tel],
+      ['Type de projet', type],
+      ['Délai souhaité', delai || 'Non précisé'],
+      ['Budget indicatif', budget || 'À discuter'],
+      ['Description', messageText],
+      ['Nom', nom],
+      ['E-mail', email],
+      ['Téléphone / WhatsApp', telephone || 'Non précisé'],
     ];
-    if (form.entreprise) details.push(['Entreprise / organisation', form.entreprise]);
+    if (entreprise) details.push(['Entreprise / organisation', entreprise]);
     const message = ['Bonjour NexaWeb Mali, je souhaite demander un devis.', ...details.map(([l, t]) => `${l} : ${t}`)].join('\n');
     setWaUrl(whatsappLink(message));
     setSent(true);
@@ -73,36 +89,37 @@ export default function Contact({ lang = 'fr' }) {
             <div hidden={step !== 1}>
               <div className="mb-3">
                 <label className="form-label" htmlFor="message">Description</label>
-                <textarea id="message" name="message" className="form-control" required value={form.message} onChange={onChange}></textarea>
-                {validated && !form.message && <div className="text-danger small">Requis</div>}
+                <textarea id="message" name="message" className="form-control" required maxLength="1500" value={form.message} onChange={onChange}></textarea>
+                {validated && !form.message.trim() && <div className="text-danger small">Requis</div>}
               </div>
               <div className="mb-3">
                 <label className="form-label" htmlFor="delai">Délai souhaité</label>
-                <input id="delai" name="delai" className="form-control" value={form.delai} onChange={onChange} />
+                <input id="delai" name="delai" className="form-control" maxLength="100" value={form.delai} onChange={onChange} />
               </div>
               <div className="mb-3">
                 <label className="form-label" htmlFor="budget">Budget indicatif</label>
-                <input id="budget" name="budget" className="form-control" value={form.budget} onChange={onChange} placeholder="À discuter" />
+                <input id="budget" name="budget" className="form-control" maxLength="100" value={form.budget} onChange={onChange} placeholder="À discuter" />
               </div>
             </div>
             <div hidden={step !== 2}>
               <div className="mb-3">
                 <label className="form-label" htmlFor="nom">Nom</label>
-                <input id="nom" name="nom" className="form-control" required value={form.nom} onChange={onChange} />
-                {validated && !form.nom && <div className="text-danger small">Requis</div>}
+                <input id="nom" name="nom" className="form-control" required maxLength="100" value={form.nom} onChange={onChange} />
+                {validated && !form.nom.trim() && <div className="text-danger small">Requis</div>}
               </div>
               <div className="mb-3">
                 <label className="form-label" htmlFor="email">E-mail</label>
-                <input id="email" name="email" type="email" className="form-control" required value={form.email} onChange={onChange} />
-                {validated && !form.email && <div className="text-danger small">Requis</div>}
+                <input id="email" name="email" type="email" className="form-control" required maxLength="254" value={form.email} onChange={onChange} aria-invalid={validated && !isValidEmail(form.email)} />
+                {validated && !form.email.trim() && <div className="text-danger small">Requis</div>}
+                {validated && form.email.trim() && !isValidEmail(form.email) && <div className="text-danger small">Adresse e-mail invalide</div>}
               </div>
               <div className="mb-3">
                 <label className="form-label" htmlFor="tel">Téléphone / WhatsApp</label>
-                <input id="tel" name="tel" className="form-control" value={form.tel} onChange={onChange} />
+                <input id="tel" name="tel" className="form-control" maxLength="30" value={form.tel} onChange={onChange} />
               </div>
               <div className="mb-3">
                 <label className="form-label" htmlFor="entreprise">Entreprise / organisation</label>
-                <input id="entreprise" name="entreprise" className="form-control" value={form.entreprise} onChange={onChange} />
+                <input id="entreprise" name="entreprise" className="form-control" maxLength="150" value={form.entreprise} onChange={onChange} />
               </div>
             </div>
             <div className="d-flex gap-2">
