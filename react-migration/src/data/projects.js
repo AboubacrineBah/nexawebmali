@@ -72,3 +72,19 @@ export const PROJECTS = [
     ], tags: ['Laravel', 'Bootstrap', 'Vite', 'MySQL'], image: 'assets/images/supermarche/Tableau de bord.webp'
   }
 ];
+
+export function localizeProject(project, i18n) {
+  const language = i18n.resolvedLanguage || i18n.language;
+  const copy = i18n.getResource(language, 'translation', `app.projects.${project.slug}`) || {};
+  const sectionTitles = i18n.getResource(language, 'translation', 'app.projectDetail.sectionTitles') || [];
+
+  return {
+    ...project,
+    ...copy,
+    details: project.details?.map((detail, index) => ({
+      ...detail,
+      ...copy.details?.[index],
+      title: sectionTitles[index] || detail.title,
+    })),
+  };
+}

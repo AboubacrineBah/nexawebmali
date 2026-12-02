@@ -2,7 +2,7 @@ import { readdir, copyFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
 
-const imagesDirectory = path.resolve('public/assets/images');
+const imagesDirectory = path.resolve('dist/assets/images');
 
 async function getWebpFiles(directory) {
   const entries = await readdir(directory, { withFileTypes: true });

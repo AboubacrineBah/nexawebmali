@@ -1,0 +1,335 @@
+{
+  "a11y": { "skipToContent": "Skip to content" },
+  "common": { "loading": "Loading…" },
+  "nav": {
+    "label": "Main navigation",
+    "home": "NexaWeb Mali, home",
+    "about": "About",
+    "services": "Services",
+    "realisations": "Our work",
+    "contact": "Contact",
+    "language": "Choose language",
+    "open": "Open menu",
+    "close": "Close menu"
+  },
+  "footer": {
+    "tagline": "Malian digital, built for the world.",
+    "description": "Web development from Bamako: WordPress sites, React applications and maintenance.",
+    "navigation": "Navigation",
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "realisations": "Our work",
+    "contact": "Contact",
+    "servicesTitle": "Services",
+    "build": "BUILD",
+    "advanced": "ADVANCED",
+    "run": "RUN",
+    "contactTitle": "Contact",
+    "legal": "Legal notice",
+    "privacy": "Privacy"
+  },
+  "meta": {
+    "defaultTitle": "Page | NexaWeb Mali",
+    "defaultDescription": "NexaWeb Mali builds modern web solutions in Bamako.",
+    "pages": {
+      "home": { "title": "NexaWeb Mali — Web developer in Bamako | WordPress, React, PHP", "description": "NexaWeb Mali builds WordPress websites, online stores and custom web applications in Bamako." },
+      "services": { "title": "WordPress, React and PHP web services | NexaWeb Mali", "description": "Explore our showcase websites, custom web applications and maintenance services in Bamako." },
+      "realisations": { "title": "Web projects | NexaWeb Mali", "description": "Explore web projects, applications and digital solutions built or demonstrated by NexaWeb Mali." },
+      "about": { "title": "About NexaWeb Mali | Web studio in Bamako", "description": "Learn about NexaWeb Mali, its founder, vision and commitment to web development in Mali." },
+      "contact": { "title": "Request a web project quote | NexaWeb Mali", "description": "Tell NexaWeb Mali about your project and request a quote for a website or application." },
+      "legal": { "title": "Legal notice | NexaWeb Mali", "description": "Legal information about NexaWeb Mali." },
+      "privacy": { "title": "Privacy policy | NexaWeb Mali", "description": "Information about data collected and used by NexaWeb Mali." }
+    },
+    "projectTitle": "{{title}} | NexaWeb Mali projects"
+  },
+  "home": {
+    "eyebrow": "Web developer · Bamako, Mali",
+    "hero": "Malian digital, built for the world.",
+    "intro": "WordPress websites, online stores and React applications: robust, attractive and scalable web solutions for businesses, entrepreneurs and organizations.",
+    "quote": "Request a quote",
+    "viewProjects": "View our work",
+    "positioningTitle": "Between premium agencies and disappointing low-cost work, there is NexaWeb Mali.",
+    "positioningText": "The local market often ranges from very expensive agencies to unreliable low-cost work. NexaWeb Mali offers another path: an agile development studio, clear pricing, and expertise in both WordPress and React/PHP to deliver solid, usable, high-performing platforms.",
+    "polesTitle": "Three areas, one commitment to quality",
+    "polesSubtitle": "From creation to maintenance.",
+    "buildTitle": "BUILD",
+    "buildText": "Fast, clear and easy-to-manage WordPress websites and online stores.",
+    "advancedTitle": "ADVANCED",
+    "advancedText": "Custom business applications and dynamic interfaces built with React and PHP.",
+    "runTitle": "RUN",
+    "runText": "Security, performance, backups and troubleshooting to keep your website healthy.",
+    "seePole": "Explore this service",
+    "projectsTitle": "Our work",
+    "projectsSubtitle": "A glimpse of what we do.",
+    "demoBadge": "Demonstration project",
+    "caseStudy": "Read the case study",
+    "allProjects": "View all projects",
+    "contactTitle": "Let's talk about your project",
+    "contactText": "A clear quote, one point of contact and transparent costs.",
+    "whatsapp": "WhatsApp"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Three pillars, one quality standard.",
+    "quote": "Request a quote",
+    "poles": {
+      "build": {
+        "title": "BUILD — Create websites that convert",
+        "intro": "Fast, clear and easy-to-manage WordPress websites and online stores.",
+        "items": [
+          { "heading": "Professional WordPress websites", "text": "A polished site to present your business, products and contact details." },
+          { "heading": "E-commerce", "text": "An online store to sell beyond Bamako, with a catalogue that is easy to manage." },
+          { "heading": "Responsive interfaces", "text": "Pages that adapt to every screen, from phones to large displays." },
+          { "heading": "Ideal for", "text": "Retailers, craftspeople, service businesses and associations." },
+          { "heading": "Technologies", "text": "WordPress · WooCommerce · HTML5 · CSS3 · Bootstrap · Laravel." },
+          { "heading": "Pricing", "text": "Based on a project specification." }
+        ]
+      },
+      "advanced": {
+        "title": "ADVANCED — Build custom applications",
+        "intro": "When an off-the-shelf model is not enough: business applications, interactive interfaces and integrations designed for your organization. We build the interface with React and the server side with PHP.",
+        "items": [
+          { "heading": "React web applications", "text": "Fast, interactive single-page applications." },
+          { "heading": "Front-end development", "text": "Clear, accessible interfaces that reflect your identity." },
+          { "heading": "PHP back-end development", "text": "Databases, business logic and custom extensions." },
+          { "heading": "APIs and integrations", "text": "Connect your website or application to your other tools." },
+          { "heading": "Custom web solutions", "text": "Have a specific need? We assess it and prepare a tailored estimate." },
+          { "heading": "Ideal for", "text": "Startups, project owners, agencies and businesses with a specific need." },
+          { "heading": "Technologies", "text": "React · JavaScript · PHP · MySQL · Laravel." },
+          { "heading": "Pricing", "text": "Daily rate or based on a project specification." }
+        ]
+      },
+      "run": {
+        "title": "RUN — Keep your website fast and secure",
+        "intro": "A live website needs ongoing care: updates, backups, security and speed. A monthly plan gives you a contact when something goes wrong and peace of mind.",
+        "items": [
+          { "heading": "WordPress maintenance and security", "text": "Updates, backups, security and troubleshooting." },
+          { "heading": "Performance optimization", "text": "Speed audits and improvements for faster-loading pages." },
+          { "heading": "Ideal for", "text": "Businesses with an existing website that they want to make reliable and secure." },
+          { "heading": "Technologies", "text": "WordPress · PHP · MySQL." },
+          { "heading": "Pricing", "text": "Monthly plan at a daily rate. One-off troubleshooting and audits are billed by the day or hour." }
+        ]
+      }
+    }
+  },
+  "about": {
+    "title": "About",
+    "intro": "NexaWeb Mali builds modern websites, applications and digital solutions for businesses, entrepreneurs and organizations.",
+    "storyTitle": "Our story",
+    "story": "NexaWeb Mali began with a simple belief: Malian businesses deserve digital tools built to an international standard. The work started in Bamako with an independent web developer. The ambition is to earn the trust of small businesses and entrepreneurs, then grow into a digital agency serving clients across Africa and internationally.",
+    "nameTitle": "A name with a purpose",
+    "nameNexa": "Connection, a new generation, innovation and an international outlook.",
+    "nameWeb": "Our work: web development.",
+    "nameMali": "Our local roots, African identity and starting point.",
+    "missionTitle": "Vision and mission",
+    "mission": "Become a reference for web engineering in West Africa and demonstrate the global competitiveness of Malian talent. Make advanced technology more accessible to local small businesses and startups.",
+    "valuesTitle": "Our values",
+    "values": [
+      { "title": "Technical excellence", "text": "We follow sound engineering practices: clean code, fast websites, and security and accessibility considered from the start." },
+      { "title": "Transparency", "text": "You know the costs and schedule before work begins and receive updates at every stage." },
+      { "title": "Agility", "text": "We adapt quickly to technology changes and to evolving project needs." },
+      { "title": "Impact", "text": "Every interface is designed to support your goals: more visibility, enquiries and sales." }
+    ],
+    "founderImageAlt": "Mr BAH Aboubacrine — Founder and full-stack web developer",
+    "portfolio": "Explore my portfolio",
+    "founderTitle": "Mr BAH Aboubacrine — Founder and full-stack web developer",
+    "founder": "Mr BAH Aboubacrine combines business insight with advanced engineering. He designs and builds projects from initial mock-up through launch."
+  },
+  "contact": {
+    "title": "Contact & quote",
+    "subtitle": "Let's talk about your project.",
+    "steps": ["Your project", "Your needs", "Your details"],
+    "stepProgress": "Step {{current}} of {{total}}: {{step}}",
+    "projectType": "Project type",
+    "choose": "Choose…",
+    "types": { "site": "Showcase website", "app": "Web application" },
+    "description": "Description",
+    "delay": "Desired timeline",
+    "budget": "Indicative budget",
+    "budgetPlaceholder": "To discuss",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "company": "Company / organization",
+    "required": "Required",
+    "invalidEmail": "Invalid email address",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Send request",
+    "submitting": "Sending…",
+    "submitError": "Sending failed. Check your connection and try again.",
+    "success": "Your request has been sent. For a quick conversation, you can also message us on WhatsApp:",
+    "writeWhatsApp": "Message us on WhatsApp",
+    "detailsTitle": "Contact details",
+    "quoteMessage": "Hello NexaWeb Mali, I would like to request a quote.",
+    "unspecified": "Not specified",
+    "toDiscuss": "To discuss",
+    "whatsappDetails": {
+      "projectType": "Project type",
+      "delay": "Desired timeline",
+      "budget": "Indicative budget",
+      "description": "Description",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone / WhatsApp",
+      "company": "Company / organization"
+    }
+  },
+  "legal": {
+    "titles": { "mentions": "Legal notice", "privacy": "Privacy" },
+    "mentions": [
+      { "title": "Publisher", "text": "NexaWeb Mali, Mr BAH Aboubacrine, Bamako, Mali." },
+      { "title": "Hosting provider", "text": "Netlify" },
+      { "title": "Website", "text": "www.nexawebmali.com" },
+      { "title": "Intellectual property", "text": "Unless stated otherwise, the text, visuals, logos and code on this website belong to NexaWeb Mali. Reproduction without written permission is prohibited. Projects shown in the portfolio belong to their respective owners and are displayed with their consent." },
+      { "title": "Liability", "text": "NexaWeb Mali endeavours to provide accurate and up-to-date information but does not guarantee that it is exhaustive. Links to third-party websites are provided for information." },
+      { "title": "Credits", "text": "Design and development: NexaWeb Mali. Fonts and icons: FontAwesome and Bootstrap." }
+    ],
+    "privacy": [
+      { "title": "Data collected", "text": "The quote form collects your name, email, phone/WhatsApp number, project type, timeline, budget and description. Requests are processed by our provider, Netlify Forms, and then sent to NexaWeb Mali so we can respond." },
+      { "title": "Use and retention", "text": "Data is kept for as long as needed to handle your request and the resulting business relationship. It is not sold or shared with parties other than Netlify, our hosting and form-processing provider." },
+      { "title": "Your rights", "text": "You may request access to, correction or deletion of your data by writing to aboubacrinebah@nexawebmali.com." },
+      { "title": "Cookies", "text": "This website does not use tracking cookies. Only technical cookies required for operation may be set." }
+    ],
+    "stackTitle": "Technology stack",
+    "stackDescription": "React, Vite, Bootstrap 5, JavaScript (ES6+), Vitest, React Router, i18next and Sass.",
+    "hosting": "Hosting: Netlify."
+  },
+  "realisations": {
+    "title": "Our work",
+    "subtitle": "A glimpse of what we do.",
+    "demoExplanation": "were created by NexaWeb Mali to demonstrate our approach and level of finish.",
+    "productionExplanation": "are projects currently being developed.",
+    "filters": { "all": "All", "wordpress": "WordPress", "vitrine": "Showcase", "ecommerce": "E-commerce", "react": "React", "gestion": "Business tools" },
+    "demoBadge": "Demonstration project",
+    "productionBadge": "In-production project",
+    "caseStudy": "Read the case study",
+    "preview": "Preview",
+    "closePreview": "Close",
+    "pagination": "Pagination",
+    "previous": "Previous",
+    "next": "Next",
+    "technologies": "Technologies:",
+    "contactTitle": "Let's talk about your project",
+    "contactText": "A clear quote, one point of contact and transparent costs.",
+    "quote": "Request a quote",
+    "whatsapp": "WhatsApp"
+  },
+  "projectDetail": {
+    "caseStudy": "Case study",
+    "gallery": "Gallery",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "← Back to projects",
+    "demoBadge": "Demonstration project",
+    "productionBadge": "In-production project",
+    "category": "Category",
+    "technologies": "Technologies",
+    "slide": "Slide {{current}} of {{total}}",
+    "sectionTitles": ["Context", "Challenges", "Solutions", "Results"]
+  },
+  "notFound": { "message": "Page not found.", "home": "Home" },
+  "maintenance": { "title": "Site under maintenance", "message": "We will be back soon." },
+  "projects": {
+    "nexaweb-mali-wordpress": {
+      "title": "NexaWeb Mali (WordPress)",
+      "desc": "A showcase website with clear navigation, portfolio examples and a quote request form.",
+      "longDesc": "A WordPress showcase website presenting NexaWeb Mali, its services and selected work, designed to build trust and generate qualified enquiries.",
+      "details": [
+        { "text": "At the launch of its freelance web-development activity, NexaWeb Mali needed a professional portfolio to present its WordPress, React and PHP expertise to local prospects and international clients." },
+        { "text": "The site needed to explain the BUILD, ADVANCED and RUN services, demonstrate technical skill through projects, and attract qualified local and international enquiries." },
+        { "text": "A custom Bootstrap-based WordPress theme, optimized imagery and a clear responsive user journey bring the offer and portfolio together." },
+        { "text": "The case study reports Lighthouse scores above 80, lightweight pages, load times under three seconds and a fully responsive layout." }
+      ]
+    },
+    "nexaweb-mali-bootstrap": {
+      "title": "NexaWeb Mali (Bootstrap)",
+      "desc": "A Bootstrap showcase website presenting services and quote requests.",
+      "longDesc": "A static HTML, CSS and Bootstrap showcase site, used as a technical and visual reference.",
+      "details": [
+        { "text": "NexaWeb Mali started in Bamako as a freelance web-development activity, with an ambition to serve African and international clients and demonstrate front-end expertise." },
+        { "text": "The site had to build credibility, attract qualified enquiries and demonstrate a polished, fast, accessible and responsive design." },
+        { "text": "A custom Bootstrap theme, optimized images and a simple responsive presentation provide a reusable front-end foundation." },
+        { "text": "The case study reports Lighthouse scores above 90, lightweight pages, load times under two seconds and full mobile responsiveness." }
+      ]
+    },
+    "afrique-artisanat": {
+      "title": "Crafts store",
+      "desc": "An online shop for a craft workshop.",
+      "longDesc": "A Laravel, Bootstrap and MySQL craft shop with a catalogue, cart, ordering and order tracking.",
+      "details": [
+        { "text": "The fictional shop gives West African craftspeople an online catalogue, connects products to their makers and accepts orders. It also demonstrates a complete Laravel application." },
+        { "text": "The experience is mobile-first, supports simulated local payment methods and prevents orders from exceeding available stock." },
+        { "text": "Laravel services handle the session cart and transactional orders; the Bootstrap interface includes customer and administration areas." },
+        { "text": "The demonstration includes a searchable catalogue, checkout, customer area and back office, with automated tests and documentation." }
+      ]
+    },
+    "association-jigi": {
+      "title": "Jigi Association",
+      "desc": "A single-page application for tracking donations.",
+      "longDesc": "A React donation-tracking application for an association, with a dashboard, donors, campaigns and beneficiaries, backed by a Laravel API.",
+      "details": [
+        { "text": "Jigi is a fictional association that records donations from several sources and currencies, tracks how funds are used and provides transparent reporting." },
+        { "text": "The product is mobile-first, keeps CFA francs, US dollars and euros separate, calculates reliable balances and gives each role appropriate access." },
+        { "text": "React and TypeScript provide the interface; a Laravel and MySQL API handles authentication, role permissions and business rules." },
+        { "text": "The concept includes donation and spending tracking, currency dashboards, campaigns, CSV exports and a read-only donor area." }
+      ]
+    },
+    "nexastock": {
+      "title": "NexaStock",
+      "desc": "Stock management for small businesses that currently rely on notebooks or spreadsheets.",
+      "longDesc": "A stock-management concept for small businesses, covering items, categories, suppliers, movements and reports.",
+      "details": [
+        { "text": "NexaStock addresses the difficulty small shops, distributors and workshops face when tracking inventory with notebooks or spreadsheets." },
+        { "text": "The concept prioritizes traceable quantities, clear movement history, separation between businesses and mobile-first daily use." },
+        { "text": "A Laravel and MySQL design uses atomic transactions, immutable stock movements, an audit log and four access roles." },
+        { "text": "The MVP scope defines eleven modules, five key user journeys and verifiable acceptance criteria for pilot testing in Bamako." }
+      ]
+    },
+    "nexagestion": {
+      "title": "NexaGestion",
+      "desc": "Commercial management for small and medium-sized businesses.",
+      "longDesc": "A business-management concept for sales, purchasing, customers, expenses and reports.",
+      "details": [
+        { "text": "NexaGestion aims to bring customer, sales, purchasing, inventory and expense information together instead of keeping it in separate tools." },
+        { "text": "The concept focuses on reducing duplicate entry, tracking operations through completion and giving managers a clear view of activity." },
+        { "text": "The proposed Laravel and MySQL solution includes business entities, transactional operations, immutable movements, an audit log and four access roles." },
+        { "text": "The MVP scope defines eleven modules, key user journeys and acceptance criteria for validation with real users in Bamako." }
+      ]
+    },
+    "garagemoderne": {
+      "title": "Garage Moderne",
+      "desc": "Business management for an auto repair shop.",
+      "longDesc": "A garage-management concept for repairs, purchasing, customers, insurance, expenses and reporting.",
+      "details": [
+        { "text": "The concept targets common workshop challenges in the UEMOA and CEMAC regions: parts losses, weak repair histories, untracked credit and fragmented customer communication." },
+        { "text": "It aims to centralize customers, suppliers, parts, repairs and purchasing, reduce duplicate entry and give managers operational visibility." },
+        { "text": "The proposed product includes a live dashboard, mobile repair orders, multi-currency invoicing, vehicle history and automated customer notifications." },
+        { "text": "The MVP scope defines eleven modules, key user journeys and acceptance criteria for validation with garage users in Bamako." }
+      ]
+    },
+    "hotel": {
+      "title": "Hotel complexes",
+      "desc": "Management for hotels and hotel groups.",
+      "longDesc": "A hotel-management concept covering reception, purchasing, guests, rooms, expenses, restaurants, pools and reports.",
+      "details": [
+        { "text": "The concept addresses fragmented hotel systems, where public websites and internal tools such as spreadsheets or local point-of-sale software do not work together." },
+        { "text": "The proposed platform aims to reduce reliance on online travel agencies, prevent stock shortages, speed up check-in and support multiple properties." },
+        { "text": "A mobile-first Laravel platform is envisioned to combine direct bookings with CRM, billing, stock and multi-site staff management." },
+        { "text": "The case study outlines an MVP scope and validation criteria for hotel users in Bamako." }
+      ]
+    },
+    "supermarche": {
+      "title": "SuguPro",
+      "desc": "Management software for a supermarket.",
+      "longDesc": "A supermarket-management concept covering reception, purchasing, customers, products, expenses, payments and reports.",
+      "details": [
+        { "text": "The concept addresses retail operations often handled with cash notebooks, mental arithmetic and spreadsheets shared through messaging apps." },
+        { "text": "It targets stockouts, overstocking, expired goods, untracked customer credit, disconnected tills and limited margin visibility." },
+        { "text": "The proposed modules cover point of sale, products and stock, purchasing, suppliers, customer credit, notifications, roles and reporting." },
+        { "text": "The case study outlines an MVP with core modules, key user journeys and acceptance criteria for validation with real users." }
+      ]
+    }
+  }
+}

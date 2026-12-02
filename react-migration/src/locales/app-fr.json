@@ -1,0 +1,270 @@
+{
+  "a11y": {
+    "skipToContent": "Aller au contenu"
+  },
+  "common": { "loading": "Chargement…" },
+  "nav": {
+    "label": "Navigation principale",
+    "home": "NexaWeb Mali, accueil",
+    "about": "À propos",
+    "services": "Services",
+    "realisations": "Réalisations",
+    "contact": "Contact",
+    "language": "Choisir la langue",
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu"
+  },
+  "footer": {
+    "tagline": "Le digital malien, pensé pour le monde.",
+    "description": "Développement web depuis Bamako : sites WordPress, applications React et maintenance.",
+    "navigation": "Navigation",
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "realisations": "Réalisations",
+    "contact": "Contact",
+    "servicesTitle": "Services",
+    "build": "BUILD",
+    "advanced": "ADVANCED",
+    "run": "RUN",
+    "contactTitle": "Contact",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité"
+  },
+  "meta": {
+    "defaultTitle": "Page | NexaWeb Mali",
+    "defaultDescription": "NexaWeb Mali conçoit des solutions web modernes à Bamako.",
+    "pages": {
+      "home": {
+        "title": "NexaWeb Mali — Développeur web à Bamako | WordPress, React, PHP",
+        "description": "NexaWeb Mali conçoit des sites WordPress, boutiques e-commerce et applications web sur mesure à Bamako."
+      },
+      "services": {
+        "title": "Services web WordPress, React et PHP | NexaWeb Mali",
+        "description": "Découvrez nos offres de sites vitrines, applications web sur mesure et maintenance web à Bamako."
+      },
+      "realisations": {
+        "title": "Réalisations web | NexaWeb Mali",
+        "description": "Découvrez les projets web, applications et solutions digitales réalisés ou démontrés par NexaWeb Mali."
+      },
+      "about": {
+        "title": "À propos de NexaWeb Mali | Studio web à Bamako",
+        "description": "Découvrez NexaWeb Mali, son fondateur, sa vision et ses engagements pour le développement web au Mali."
+      },
+      "contact": {
+        "title": "Demander un devis web | NexaWeb Mali",
+        "description": "Présentez votre projet à NexaWeb Mali et obtenez un devis pour votre site ou application."
+      },
+      "legal": {
+        "title": "Mentions légales | NexaWeb Mali",
+        "description": "Informations légales concernant NexaWeb Mali."
+      },
+      "privacy": {
+        "title": "Politique de confidentialité | NexaWeb Mali",
+        "description": "Informations sur les données collectées et utilisées par NexaWeb Mali."
+      }
+    },
+    "projectTitle": "{{title}} | Réalisations NexaWeb Mali"
+  },
+  "home": {
+    "eyebrow": "Développeur web · Bamako, Mali",
+    "hero": "Le digital malien, pensé pour le monde.",
+    "intro": "Sites WordPress, boutiques en ligne et applications React : des solutions web robustes, esthétiques et évolutives pour les entreprises, entrepreneurs et organisations.",
+    "quote": "Demander un devis",
+    "viewProjects": "Voir les réalisations",
+    "positioningTitle": "Entre l’agence premium et le low-cost qui déçoit, il y a NexaWeb Mali.",
+    "positioningText": "L’offre locale se partage souvent entre des agences aux tarifs très élevés et des prestations peu fiables à bas prix. NexaWeb Mali propose une autre voie : un studio de développement agile, des coûts annoncés clairement et une double maîtrise de WordPress et de React/PHP pour livrer des plateformes solides, lisibles et performantes.",
+    "polesTitle": "Trois pôles, une même exigence de qualité",
+    "polesSubtitle": "De la création à la maintenance.",
+    "buildTitle": "Pôle BUILD",
+    "buildText": "Sites vitrines et boutiques en ligne WordPress, rapides, clairs et faciles à gérer.",
+    "advancedTitle": "Pôle ADVANCED",
+    "advancedText": "Applications métiers et interfaces dynamiques sur mesure, avec React et PHP.",
+    "runTitle": "Pôle RUN",
+    "runText": "Sécurité, performances, sauvegardes et dépannage pour que votre site reste en forme.",
+    "seePole": "Voir le pôle",
+    "projectsTitle": "Nos réalisations",
+    "projectsSubtitle": "Un aperçu de notre travail.",
+    "demoBadge": "Projet de démonstration",
+    "caseStudy": "Lire l’étude de cas",
+    "allProjects": "Voir toutes les réalisations",
+    "contactTitle": "Parlons de votre projet",
+    "contactText": "Un devis clair, un interlocuteur unique, des coûts annoncés à l'avance.",
+    "whatsapp": "WhatsApp"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Trois pôles, une même exigence de qualité.",
+    "quote": "Demander un devis",
+    "poles": {
+      "build": {
+        "title": "Pôle BUILD — Créer des sites qui convertissent",
+        "intro": "Sites vitrines et boutiques en ligne WordPress, rapides, clairs et faciles à gérer.",
+        "items": [
+          { "heading": "Sites WordPress professionnels", "text": "Une vitrine soignée pour présenter votre activité, vos produits et vos coordonnées." },
+          { "heading": "E-commerce", "text": "Une boutique en ligne pour vendre au-delà de Bamako, avec un catalogue simple à gérer." },
+          { "heading": "Interfaces responsive", "text": "Des pages qui s’adaptent à tous les écrans, du téléphone au grand écran." },
+          { "heading": "Idéal pour", "text": "Commerçants, artisans, entreprises de services, associations." },
+          { "heading": "Technologies", "text": "WordPress · WooCommerce · HTML5 · CSS3 · Bootstrap · Laravel." },
+          { "heading": "Tarifs", "text": "sur cahier des charges." }
+        ]
+      },
+      "advanced": {
+        "title": "Pôle ADVANCED — Concevoir des applications sur mesure",
+        "intro": "Quand un modèle ne suffit plus : applications métiers, interfaces interactives et intégrations pensées pour votre organisation. Nous construisons l’interface avec React et la partie serveur avec PHP.",
+        "items": [
+          { "heading": "Applications web React", "text": "Des applications monopages rapides et interactives." },
+          { "heading": "Développement front-end", "text": "Des interfaces claires, accessibles et fidèles à votre identité." },
+          { "heading": "Développement back-end PHP", "text": "Bases de données, logique métier et extensions sur mesure." },
+          { "heading": "API et intégrations", "text": "Relier votre site ou votre application à vos autres outils." },
+          { "heading": "Solutions web sur mesure", "text": "Un besoin spécifique ? Nous étudions et chiffrons une solution dédiée." },
+          { "heading": "Idéal pour", "text": "Startups, porteurs de projets, agences et entreprises ayant un besoin spécifique." },
+          { "heading": "Technologies", "text": "React · JavaScript · PHP · MySQL · Laravel." },
+          { "heading": "Tarifs", "text": "Au taux journalier ou sur cahier des charges." }
+        ]
+      },
+      "run": {
+        "title": "Pôle RUN — Garder votre site rapide et sûr",
+        "intro": "Un site en ligne demande un suivi : mises à jour, sauvegardes, sécurité, vitesse. Avec un abonnement mensuel, vous avez un interlocuteur en cas de problème et l’esprit libre.",
+        "items": [
+          { "heading": "Maintenance et sécurité WordPress", "text": "Mises à jour, sauvegardes, sécurité et dépannage." },
+          { "heading": "Optimisation des performances", "text": "Audit de vitesse et réglages pour des pages qui se chargent plus vite." },
+          { "heading": "Idéal pour", "text": "Entreprises qui ont déjà un site web, veulent le fiabiliser et le sécuriser." },
+          { "heading": "Technologies", "text": "WordPress · PHP · MySQL." },
+          { "heading": "Tarifs", "text": "Abonnement mensuel : au taux journalier. Dépannage ponctuel et audits : facturés au taux journalier ou à l’heure." }
+        ]
+      }
+    }
+  },
+  "about": {
+    "title": "À propos",
+    "intro": "NexaWeb Mali conçoit des sites, des applications et des solutions digitales modernes pour les entreprises, entrepreneurs et organisations.",
+    "storyTitle": "Notre histoire",
+    "story": "NexaWeb Mali est né d’une conviction simple : les entreprises maliennes méritent des outils numériques de niveau international. L’activité démarre à Bamako, avec un développeur web indépendant. L’ambition : bâtir une réputation solide auprès des PME et des entrepreneurs, puis devenir une agence digitale capable de servir des clients africains et internationaux.",
+    "nameTitle": "Un nom qui porte le projet",
+    "nameNexa": "Connexion, nouvelle génération, innovation et ouverture internationale.",
+    "nameWeb": "Notre métier : le développement web.",
+    "nameMali": "Notre ancrage local, notre identité africaine et notre point de départ.",
+    "missionTitle": "Vision et mission",
+    "mission": "Devenir une référence de l’ingénierie web en Afrique de l’Ouest et démontrer la compétitivité mondiale des talents maliens. Démocratiser l’accès aux technologies de pointe pour les PME et les startups locales.",
+    "valuesTitle": "Nos valeurs",
+    "values": [
+      { "title": "Excellence technique", "text": "Nous appliquons les meilleures pratiques de programmation : un code propre, des sites rapides, la sécurité et l’accessibilité pensées dès la conception." },
+      { "title": "Transparence", "text": "Vous connaissez les coûts et les délais avant le début du projet, et vous êtes tenu informé à chaque étape." },
+      { "title": "Agilité", "text": "Nous nous adaptons rapidement aux évolutions technologiques et aux évolutions de votre besoin en cours de route." },
+      { "title": "Impact", "text": "Chaque interface est pensée pour servir vos objectifs : plus de visibilité, plus de contacts, plus de ventes." }
+    ],
+    "founderImageAlt": "M. BAH Aboubacrine — Fondateur et développeur web full-stack",
+    "portfolio": "Découvrir mon portfolio",
+    "founderTitle": "M. BAH Aboubacrine — Fondateur et développeur web full-stack",
+    "founder": "M. BAH Aboubacrine associe une vision business à une ingénierie technique avancée. Il conçoit et développe vos projets de la maquette à la mise en ligne."
+  },
+  "contact": {
+    "title": "Contact & devis",
+    "subtitle": "Parlons de votre projet.",
+    "steps": ["Votre projet", "Votre besoin", "Vos coordonnées"],
+    "stepProgress": "Étape {{current}} sur {{total}} : {{step}}",
+    "projectType": "Type de projet",
+    "choose": "Choisir…",
+    "types": { "site": "Site vitrine", "app": "Application web" },
+    "description": "Description",
+    "delay": "Délai souhaité",
+    "budget": "Budget indicatif",
+    "budgetPlaceholder": "À discuter",
+    "name": "Nom",
+    "email": "E-mail",
+    "phone": "Téléphone / WhatsApp",
+    "company": "Entreprise / organisation",
+    "required": "Requis",
+    "invalidEmail": "Adresse e-mail invalide",
+    "back": "Retour",
+    "next": "Suivant",
+    "submit": "Envoyer la demande",
+    "submitting": "Envoi en cours…",
+    "submitError": "L’envoi a échoué. Vérifiez votre connexion, puis réessayez.",
+    "success": "Votre demande a bien été transmise. Pour échanger rapidement, vous pouvez également nous écrire via WhatsApp :",
+    "writeWhatsApp": "Écrire sur WhatsApp",
+    "detailsTitle": "Coordonnées",
+    "quoteMessage": "Bonjour NexaWeb Mali, je souhaite demander un devis.",
+    "unspecified": "Non précisé",
+    "toDiscuss": "À discuter",
+    "whatsappDetails": {
+      "projectType": "Type de projet",
+      "delay": "Délai souhaité",
+      "budget": "Budget indicatif",
+      "description": "Description",
+      "name": "Nom",
+      "email": "E-mail",
+      "phone": "Téléphone / WhatsApp",
+      "company": "Entreprise / organisation"
+    }
+  },
+  "legal": {
+    "titles": { "mentions": "Mentions légales", "privacy": "Confidentialité" },
+    "mentions": [
+      { "title": "Éditeur", "text": "NexaWeb Mali, M. BAH Aboubacrine, Bamako, Mali." },
+      { "title": "Hébergeur", "text": "Netlify" },
+      { "title": "Lien du site web", "text": "www.nexawebmali.com" },
+      { "title": "Propriété intellectuelle", "text": "Les textes, visuels, logos et le code de ce site sont la propriété de NexaWeb Mali, sauf mention contraire. Toute reproduction sans autorisation écrite est interdite. Les projets présentés dans la page Réalisations appartiennent à leurs propriétaires respectifs et sont montrés avec leur accord." },
+      { "title": "Responsabilité", "text": "NexaWeb Mali s’efforce de fournir des informations exactes et à jour, sans garantie d’exhaustivité. Les liens vers des sites tiers sont fournis à titre d’information." },
+      { "title": "Crédits", "text": "Conception et développement : NexaWeb Mali. Polices et icônes : FontAwesome et Bootstrap." }
+    ],
+    "privacy": [
+      { "title": "Données collectées", "text": "Le formulaire de devis collecte votre nom, e-mail, téléphone/WhatsApp, type de projet, délai, budget et description. Les demandes sont traitées par Netlify Forms, notre prestataire, puis transmises à NexaWeb Mali pour répondre à votre demande." },
+      { "title": "Usage et conservation", "text": "Les données sont conservées le temps nécessaire au traitement de votre demande et à la relation commerciale. Elles ne sont pas vendues ni partagées avec des tiers autres que Netlify, notre prestataire d’hébergement et de traitement des formulaires." },
+      { "title": "Vos droits", "text": "Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à aboubacrinebah@nexawebmali.com." },
+      { "title": "Cookies", "text": "Ce site n'utilise pas de cookies de suivi. Seuls des cookies techniques nécessaires au fonctionnement peuvent être déposés." }
+    ],
+    "stackTitle": "Stack technologique",
+    "stackDescription": "React, Vite, Bootstrap 5, JavaScript (ES6+), Vitest, React Router, i18next, Sass.",
+    "hosting": "Hébergement : Netlify."
+  },
+  "realisations": {
+    "title": "Nos réalisations",
+    "subtitle": "Un aperçu de notre travail.",
+    "demoExplanation": "ont été conçus par NexaWeb Mali pour montrer notre méthode et notre niveau de finition.",
+    "productionExplanation": "sont des réalisations en cours de développement.",
+    "filters": {
+      "all": "Tout",
+      "wordpress": "WordPress",
+      "vitrine": "Site vitrine",
+      "ecommerce": "E-commerce",
+      "react": "React",
+      "gestion": "Gestion"
+    },
+    "demoBadge": "Projet de démonstration",
+    "productionBadge": "Projet en production",
+    "caseStudy": "Lire l’étude de cas",
+    "preview": "Aperçu",
+    "closePreview": "Fermer",
+    "pagination": "Pagination",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "technologies": "Technologies :",
+    "contactTitle": "Parlons de votre projet",
+    "contactText": "Un devis clair, un interlocuteur unique, des coûts annoncés à l'avance.",
+    "quote": "Demander un devis",
+    "whatsapp": "WhatsApp"
+  },
+  "projectDetail": {
+    "caseStudy": "Étude de cas",
+    "gallery": "Galerie",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "back": "← Retour aux réalisations",
+    "demoBadge": "Projet de démonstration",
+    "productionBadge": "Projet en production",
+    "category": "Catégorie",
+    "technologies": "Technologies",
+    "slide": "Diapositive {{current}} sur {{total}}",
+    "sectionTitles": ["Contexte", "Défis", "Solutions", "Résultats"]
+  },
+  "notFound": {
+    "message": "Page introuvable.",
+    "home": "Accueil"
+  },
+  "maintenance": {
+    "title": "Site en maintenance",
+    "message": "Nous revenons bientôt."
+  }
+}

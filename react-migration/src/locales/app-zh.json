@@ -1,0 +1,335 @@
+{
+  "a11y": { "skipToContent": "跳到正文" },
+  "common": { "loading": "正在加载…" },
+  "nav": {
+    "label": "主导航",
+    "home": "NexaWeb Mali，首页",
+    "about": "关于",
+    "services": "服务",
+    "realisations": "作品",
+    "contact": "联系",
+    "language": "选择语言",
+    "open": "打开菜单",
+    "close": "关闭菜单"
+  },
+  "footer": {
+    "tagline": "源自马里的数字服务，面向世界。",
+    "description": "扎根巴马科的网络开发：WordPress 网站、React 应用和维护服务。",
+    "navigation": "导航",
+    "home": "首页",
+    "about": "关于",
+    "services": "服务",
+    "realisations": "作品",
+    "contact": "联系",
+    "servicesTitle": "服务",
+    "build": "建设",
+    "advanced": "定制开发",
+    "run": "维护",
+    "contactTitle": "联系",
+    "legal": "法律声明",
+    "privacy": "隐私"
+  },
+  "meta": {
+    "defaultTitle": "页面 | NexaWeb Mali",
+    "defaultDescription": "NexaWeb Mali 在巴马科打造现代网络解决方案。",
+    "pages": {
+      "home": { "title": "NexaWeb Mali — 巴马科网络开发 | WordPress、React、PHP", "description": "NexaWeb Mali 在巴马科打造 WordPress 网站、在线商店和定制网络应用。" },
+      "services": { "title": "WordPress、React 和 PHP 网络服务 | NexaWeb Mali", "description": "了解我们在巴马科提供的展示网站、定制网络应用和维护服务。" },
+      "realisations": { "title": "网络作品 | NexaWeb Mali", "description": "浏览 NexaWeb Mali 打造或演示的网站、应用和数字解决方案。" },
+      "about": { "title": "关于 NexaWeb Mali | 巴马科网络工作室", "description": "了解 NexaWeb Mali、创始人、愿景以及对马里网络开发的承诺。" },
+      "contact": { "title": "申请网络项目报价 | NexaWeb Mali", "description": "向 NexaWeb Mali 介绍您的项目，并申请网站或应用报价。" },
+      "legal": { "title": "法律声明 | NexaWeb Mali", "description": "NexaWeb Mali 的法律信息。" },
+      "privacy": { "title": "隐私政策 | NexaWeb Mali", "description": "关于 NexaWeb Mali 收集和使用的数据的信息。" }
+    },
+    "projectTitle": "{{title}} | NexaWeb Mali 作品"
+  },
+  "home": {
+    "eyebrow": "网络开发 · 马里巴马科",
+    "hero": "面向世界的马里数字。",
+    "intro": "WordPress 网站、在线商店和 React 应用：为企业、创业者和组织打造稳健、美观且易于扩展的网络解决方案。",
+    "quote": "申请报价",
+    "viewProjects": "查看作品",
+    "positioningTitle": "在高价代理机构与令人失望的低价服务之间，选择 NexaWeb Mali。",
+    "positioningText": "本地市场往往只有收费很高的代理机构，或质量不稳定的低价服务。NexaWeb Mali 提供另一种选择：灵活的开发工作室、透明报价，并同时掌握 WordPress 与 React/PHP，交付稳健、易用且高效的平台。",
+    "polesTitle": "三个服务方向，同一品质标准",
+    "polesSubtitle": "从创建到维护。",
+    "buildTitle": "网站建设",
+    "buildText": "快速、清晰、易管理的 WordPress 网站和在线商店。",
+    "advancedTitle": "定制开发",
+    "advancedText": "使用 React 和 PHP 打造定制业务应用与动态界面。",
+    "runTitle": "运行维护",
+    "runText": "安全、性能、备份和故障排查，让网站保持良好状态。",
+    "seePole": "了解此服务",
+    "projectsTitle": "我们的作品",
+    "projectsSubtitle": "我们的工作一览。",
+    "demoBadge": "演示项目",
+    "caseStudy": "阅读案例",
+    "allProjects": "查看全部作品",
+    "contactTitle": "聊聊您的项目",
+    "contactText": "报价清晰、专人对接、费用透明。",
+    "whatsapp": "WhatsApp"
+  },
+  "services": {
+    "title": "服务",
+    "subtitle": "三个服务方向，同一品质标准。",
+    "quote": "申请报价",
+    "poles": {
+      "build": {
+        "title": "网站建设 — 打造促进转化的网站",
+        "intro": "快速、清晰、易管理的 WordPress 网站和在线商店。",
+        "items": [
+          { "heading": "专业 WordPress 网站", "text": "精心设计的网站，用于展示业务、产品和联系方式。" },
+          { "heading": "电子商务", "text": "在线商店帮助您将销售拓展到巴马科以外，目录管理简单。" },
+          { "heading": "响应式界面", "text": "页面适配手机到大屏幕等各种设备。" },
+          { "heading": "适合对象", "text": "零售商、手工艺人、服务企业和协会。" },
+          { "heading": "技术", "text": "WordPress · WooCommerce · HTML5 · CSS3 · Bootstrap · Laravel。" },
+          { "heading": "价格", "text": "根据项目需求说明报价。" }
+        ]
+      },
+      "advanced": {
+        "title": "定制开发 — 构建专属应用",
+        "intro": "当现成方案不够用时：为您的组织设计业务应用、交互界面和系统集成。我们使用 React 构建界面，以 PHP 实现服务器端功能。",
+        "items": [
+          { "heading": "React 网络应用", "text": "快速、交互式的单页应用。" },
+          { "heading": "前端开发", "text": "清晰、易访问且符合品牌形象的界面。" },
+          { "heading": "PHP 后端开发", "text": "数据库、业务逻辑和定制扩展。" },
+          { "heading": "API 与集成", "text": "将网站或应用连接到您的其他工具。" },
+          { "heading": "定制网络解决方案", "text": "有具体需求？我们会评估并提供专属报价。" },
+          { "heading": "适合对象", "text": "初创公司、项目发起人、代理机构及有特定需求的企业。" },
+          { "heading": "技术", "text": "React · JavaScript · PHP · MySQL · Laravel。" },
+          { "heading": "价格", "text": "按日费率或根据项目需求说明报价。" }
+        ]
+      },
+      "run": {
+        "title": "运行维护 — 让网站快速又安全",
+        "intro": "上线后的网站需要持续维护：更新、备份、安全和速度。月度服务可让您在出现问题时获得协助，更安心地运营。",
+        "items": [
+          { "heading": "WordPress 维护与安全", "text": "更新、备份、安全和故障排查。" },
+          { "heading": "性能优化", "text": "速度审计和调整，让页面加载更快。" },
+          { "heading": "适合对象", "text": "希望提高现有网站可靠性和安全性的企业。" },
+          { "heading": "技术", "text": "WordPress · PHP · MySQL。" },
+          { "heading": "价格", "text": "月度服务按日费率计价；临时排障和审计按日或按小时计费。" }
+        ]
+      }
+    }
+  },
+  "about": {
+    "title": "关于",
+    "intro": "NexaWeb Mali 为企业、创业者和组织打造现代网站、应用和数字解决方案。",
+    "storyTitle": "我们的故事",
+    "story": "NexaWeb Mali 源于一个简单的信念：马里企业值得拥有符合国际水准的数字工具。业务从巴马科的一位独立网络开发者起步。我们的目标是赢得中小企业和创业者的信任，并逐步成长为服务非洲及国际客户的数字代理机构。",
+    "nameTitle": "名字背后的含义",
+    "nameNexa": "连接、新一代、创新和国际视野。",
+    "nameWeb": "我们的专业：网络开发。",
+    "nameMali": "我们的本地根基、非洲身份和起点。",
+    "missionTitle": "愿景与使命",
+    "mission": "成为西非网络工程领域的标杆，展现马里人才的全球竞争力，并让本地中小企业和初创公司更容易获得先进技术。",
+    "valuesTitle": "我们的价值观",
+    "values": [
+      { "title": "技术卓越", "text": "遵循良好工程实践：代码整洁、网站快速，并从项目开始就考虑安全与无障碍。" },
+      { "title": "透明", "text": "项目开始前明确费用和时间安排，并在每个阶段向您更新进展。" },
+      { "title": "灵活", "text": "快速适应技术变化和项目需求的调整。" },
+      { "title": "影响力", "text": "每个界面都服务于您的目标：提高曝光、咨询和销售。" }
+    ],
+    "founderImageAlt": "BAH Aboubacrine 先生 — 创始人及全栈网络开发者",
+    "portfolio": "查看我的作品集",
+    "founderTitle": "BAH Aboubacrine 先生 — 创始人及全栈网络开发者",
+    "founder": "BAH Aboubacrine 先生将商业视角与先进工程能力相结合，从原型设计到上线全程构建您的项目。"
+  },
+  "contact": {
+    "title": "联系与报价",
+    "subtitle": "聊聊您的项目。",
+    "steps": ["您的项目", "您的需求", "您的联系方式"],
+    "stepProgress": "第 {{current}} 步，共 {{total}} 步：{{step}}",
+    "projectType": "项目类型",
+    "choose": "请选择…",
+    "types": { "site": "展示网站", "app": "网络应用" },
+    "description": "项目说明",
+    "delay": "期望时间",
+    "budget": "预算范围",
+    "budgetPlaceholder": "可进一步讨论",
+    "name": "姓名",
+    "email": "电子邮箱",
+    "phone": "电话 / WhatsApp",
+    "company": "公司 / 组织",
+    "required": "必填",
+    "invalidEmail": "电子邮箱地址无效",
+    "back": "返回",
+    "next": "下一步",
+    "submit": "发送请求",
+    "submitting": "正在发送…",
+    "submitError": "发送失败。请检查网络连接后重试。",
+    "success": "您的请求已发送。如需快速沟通，也可以通过 WhatsApp 联系我们：",
+    "writeWhatsApp": "通过 WhatsApp 联系",
+    "detailsTitle": "联系方式",
+    "quoteMessage": "您好 NexaWeb Mali，我想申请项目报价。",
+    "unspecified": "未说明",
+    "toDiscuss": "待讨论",
+    "whatsappDetails": {
+      "projectType": "项目类型",
+      "delay": "期望时间",
+      "budget": "预算范围",
+      "description": "项目说明",
+      "name": "姓名",
+      "email": "电子邮箱",
+      "phone": "电话 / WhatsApp",
+      "company": "公司 / 组织"
+    }
+  },
+  "legal": {
+    "titles": { "mentions": "法律声明", "privacy": "隐私" },
+    "mentions": [
+      { "title": "发布者", "text": "NexaWeb Mali，BAH Aboubacrine 先生，马里巴马科。" },
+      { "title": "托管服务商", "text": "Netlify" },
+      { "title": "网站", "text": "www.nexawebmali.com" },
+      { "title": "知识产权", "text": "除另有说明外，本网站的文字、视觉素材、标志和代码归 NexaWeb Mali 所有。未经书面许可不得复制。作品页面展示的项目归各自所有者所有，并已获准展示。" },
+      { "title": "责任", "text": "NexaWeb Mali 努力提供准确、最新的信息，但不保证内容完整。第三方网站链接仅供参考。" },
+      { "title": "版权信息", "text": "设计与开发：NexaWeb Mali。字体和图标：FontAwesome 与 Bootstrap。" }
+    ],
+    "privacy": [
+      { "title": "收集的数据", "text": "报价表单会收集姓名、电子邮箱、电话/WhatsApp、项目类型、时间安排、预算和项目说明。请求由表单服务商 Netlify Forms 处理，然后发送给 NexaWeb Mali 以便回复。" },
+      { "title": "使用与保存", "text": "数据仅在处理请求和相关商业联系所需期间保存。除托管和表单处理服务商 Netlify 外，不会出售或分享给其他方。" },
+      { "title": "您的权利", "text": "您可以发送邮件至 aboubacrinebah@nexawebmali.com，申请访问、更正或删除您的数据。" },
+      { "title": "Cookie", "text": "本网站不使用跟踪 Cookie。仅可能设置网站运行所必需的技术 Cookie。" }
+    ],
+    "stackTitle": "技术栈",
+    "stackDescription": "React、Vite、Bootstrap 5、JavaScript (ES6+)、Vitest、React Router、i18next 和 Sass。",
+    "hosting": "托管：Netlify。"
+  },
+  "realisations": {
+    "title": "我们的作品",
+    "subtitle": "我们的工作一览。",
+    "demoExplanation": "由 NexaWeb Mali 打造，用于展示我们的工作方式和完成质量。",
+    "productionExplanation": "是正在开发中的项目。",
+    "filters": { "all": "全部", "wordpress": "WordPress", "vitrine": "展示网站", "ecommerce": "电子商务", "react": "React", "gestion": "管理系统" },
+    "demoBadge": "演示项目",
+    "productionBadge": "已上线项目",
+    "caseStudy": "阅读案例",
+    "preview": "预览",
+    "closePreview": "关闭",
+    "pagination": "分页",
+    "previous": "上一页",
+    "next": "下一页",
+    "technologies": "技术：",
+    "contactTitle": "聊聊您的项目",
+    "contactText": "报价清晰、专人对接、费用透明。",
+    "quote": "申请报价",
+    "whatsapp": "WhatsApp"
+  },
+  "projectDetail": {
+    "caseStudy": "案例研究",
+    "gallery": "图库",
+    "previous": "上一张",
+    "next": "下一张",
+    "back": "← 返回作品",
+    "demoBadge": "演示项目",
+    "productionBadge": "已上线项目",
+    "category": "类别",
+    "technologies": "技术",
+    "slide": "第 {{current}} 张，共 {{total}} 张",
+    "sectionTitles": ["背景", "挑战", "方案", "成果"]
+  },
+  "notFound": { "message": "找不到此页面。", "home": "首页" },
+  "maintenance": { "title": "网站维护中", "message": "我们很快回来。" },
+  "projects": {
+    "nexaweb-mali-wordpress": {
+      "title": "NexaWeb Mali（WordPress）",
+      "desc": "展示网站，包含清晰导航、作品示例和报价表单。",
+      "longDesc": "WordPress 展示网站，介绍 NexaWeb Mali 的服务和作品，旨在建立信任并获得有效咨询。",
+      "details": [
+        { "text": "在自由网络开发业务启动时，NexaWeb Mali 需要专业作品集，向本地潜在客户和国际客户展示 WordPress、React 与 PHP 技能。" },
+        { "text": "网站需要清晰介绍 BUILD、ADVANCED、RUN 服务，以项目展示技术能力，并吸引有效咨询。" },
+        { "text": "定制 Bootstrap 风格的 WordPress 主题、优化图片和响应式流程，将服务与作品整合展示。" },
+        { "text": "案例报告称 Lighthouse 得分超过 80，页面轻量、加载时间少于三秒，并完全适配移动设备。" }
+      ]
+    },
+    "nexaweb-mali-bootstrap": {
+      "title": "NexaWeb Mali（Bootstrap）",
+      "desc": "使用 Bootstrap 构建的展示网站，介绍服务并接受报价请求。",
+      "longDesc": "基于 HTML、CSS 和 Bootstrap 的静态展示网站，作为技术与视觉参考。",
+      "details": [
+        { "text": "NexaWeb Mali 从巴马科的自由网络开发业务起步，希望服务非洲及国际客户，并展示前端能力。" },
+        { "text": "网站需建立可信度、吸引有效咨询，并展示精致、快速、易访问且响应式的设计。" },
+        { "text": "定制 Bootstrap 主题、优化图片和简洁的响应式展示，构成可复用的前端基础。" },
+        { "text": "案例报告称 Lighthouse 得分超过 90，加载时间少于两秒，并完全适配移动设备。" }
+      ]
+    },
+    "afrique-artisanat": {
+      "title": "手工艺品商店",
+      "desc": "为手工艺工作室打造的在线商店。",
+      "longDesc": "基于 Laravel、Bootstrap 和 MySQL 的手工艺品商店，提供目录、购物车、下单和订单跟踪。",
+      "details": [
+        { "text": "这家虚构商店展示西非手工艺人的作品，将产品与创作者关联并接受在线订单，同时演示完整的 Laravel 应用。" },
+        { "text": "体验以移动设备为先，模拟本地支付方式，并防止订单数量超过可用库存。" },
+        { "text": "Laravel 服务处理会话购物车和事务订单；Bootstrap 界面包括客户区和管理区。" },
+        { "text": "演示内容包括可筛选目录、结账流程、客户区和后台，并配有自动化测试与文档。" }
+      ]
+    },
+    "association-jigi": {
+      "title": "Jigi 协会",
+      "desc": "用于跟踪捐款的单页应用。",
+      "longDesc": "为协会打造的 React 捐款跟踪应用，包含仪表板、捐赠者、活动和受益人，并由 Laravel API 支持。",
+      "details": [
+        { "text": "Jigi 是一个虚构协会，用于记录来自不同来源和币种的捐款、跟踪资金用途并提供透明报告。" },
+        { "text": "产品以移动端为先，区分西非法郎、美元和欧元，可靠计算余额，并按角色分配访问权限。" },
+        { "text": "界面采用 React 和 TypeScript；Laravel 与 MySQL API 处理身份验证、角色权限和业务规则。" },
+        { "text": "方案包括捐款与支出跟踪、多币种仪表板、活动、CSV 导出和只读捐赠者专区。" }
+      ]
+    },
+    "nexastock": {
+      "title": "NexaStock",
+      "desc": "帮助仍使用笔记本或电子表格的小企业管理库存。",
+      "longDesc": "面向小企业的库存管理方案，涵盖商品、类别、供应商、库存变动和报表。",
+      "details": [
+        { "text": "NexaStock 解决小商店、分销商和工坊使用笔记本或电子表格记录库存时遇到的问题。" },
+        { "text": "方案强调数量可追踪、变动历史清晰、企业数据隔离和适合日常移动端使用。" },
+        { "text": "Laravel 与 MySQL 设计包含原子事务、不可变库存变动、审计日志和四种访问角色。" },
+        { "text": "MVP 范围定义了 11 个模块、5 条核心用户流程和在巴马科试点验证的验收标准。" }
+      ]
+    },
+    "nexagestion": {
+      "title": "NexaGestion",
+      "desc": "面向中小企业的商业管理方案。",
+      "longDesc": "涵盖销售、采购、客户、费用和报表的业务管理方案。",
+      "details": [
+        { "text": "NexaGestion 希望整合客户、销售、采购、库存和费用信息，减少分散使用多个工具的情况。" },
+        { "text": "方案重点是减少重复录入、跟踪业务处理进度，并让管理者清晰了解经营情况。" },
+        { "text": "Laravel 与 MySQL 方案包括业务实体、事务操作、不可变记录、审计日志和四种访问角色。" },
+        { "text": "MVP 范围定义了 11 个模块、主要用户流程和在巴马科真实用户中验证的验收标准。" }
+      ]
+    },
+    "garagemoderne": {
+      "title": "Garage Moderne",
+      "desc": "汽车维修车间的业务管理方案。",
+      "longDesc": "面向修理厂的管理方案，涵盖维修、采购、客户、保险、费用和报表。",
+      "details": [
+        { "text": "方案面向西非和中非经济区修理厂的常见难题：零件损失、维修记录不足、赊账难追踪和客户沟通分散。" },
+        { "text": "目标是整合客户、供应商、零件、维修和采购，减少重复录入并提高管理可见性。" },
+        { "text": "产品构想包括实时仪表板、移动维修工单、多币种账单、车辆历史和自动客户通知。" },
+        { "text": "MVP 范围定义了 11 个模块、主要用户流程和在巴马科修理厂中验证的验收标准。" }
+      ]
+    },
+    "hotel": {
+      "title": "酒店综合体",
+      "desc": "面向酒店和酒店集团的管理方案。",
+      "longDesc": "涵盖前台、采购、住客、客房、费用、餐厅、泳池和报表的酒店管理方案。",
+      "details": [
+        { "text": "方案针对酒店系统分散的问题：对外网站与电子表格、本地点餐系统等内部工具互不连通。" },
+        { "text": "平台旨在降低对在线旅行社的依赖，减少缺货、加快入住办理并支持多家酒店。" },
+        { "text": "构想中的移动优先 Laravel 平台将直接预订与 CRM、账单、库存和多地点员工管理结合起来。" },
+        { "text": "案例说明了 MVP 范围和在巴马科酒店用户中验证的标准。" }
+      ]
+    },
+    "supermarche": {
+      "title": "SuguPro",
+      "desc": "超市管理软件方案。",
+      "longDesc": "涵盖接待、采购、客户、商品、费用、付款和报表的超市管理方案。",
+      "details": [
+        { "text": "方案针对零售业务仍依赖现金本、心算以及通过即时通讯分享电子表格等情况。" },
+        { "text": "重点问题包括缺货、积压、商品过期、客户赊账无记录、收银台数据分散和利润不透明。" },
+        { "text": "模块构想包括 POS、商品与库存、采购、供应商、客户赊账、通知、角色和经营报表。" },
+        { "text": "案例概述了 MVP 核心模块、主要用户流程和真实用户验证标准。" }
+      ]
+    }
+  }
+}

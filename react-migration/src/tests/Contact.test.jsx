@@ -1,6 +1,7 @@
 import { render, screen, fireEvent } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { afterEach, beforeEach, vi } from 'vitest';
+import '../i18n.js';
 import Contact from '../pages/Contact.jsx';
 
 const wrap = (ui) => render(<MemoryRouter>{ui}</MemoryRouter>);

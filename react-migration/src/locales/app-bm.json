@@ -1,0 +1,335 @@
+{
+  "a11y": { "skipToContent": "Ta ɲɛfɔli la" },
+  "common": { "loading": "Loading…" },
+  "nav": {
+    "label": "Kɔnɔfɔli fɛɛrɛ",
+    "home": "NexaWeb Mali, so",
+    "about": "An ka kuma",
+    "services": "Baara",
+    "realisations": "An ka baara",
+    "contact": "Sɛbɛnni",
+    "language": "Kan sugandi",
+    "open": "Menu dayɛlɛ",
+    "close": "Menu datugu"
+  },
+  "footer": {
+    "tagline": "Mali digital, dilanni bɛ diɲɛ bɛɛ ma.",
+    "description": "Web dilanni Bamako: WordPress sites, React applications ani maintenance.",
+    "navigation": "Taama fɛɛrɛ",
+    "home": "So",
+    "about": "An ka kuma",
+    "services": "Baara",
+    "realisations": "An ka baara",
+    "contact": "Sɛbɛnni",
+    "servicesTitle": "Baara",
+    "build": "BUILD",
+    "advanced": "ADVANCED",
+    "run": "RUN",
+    "contactTitle": "Sɛbɛnni",
+    "legal": "Sariya kunnafoni",
+    "privacy": "Kunnafoni ɲɛnabɔli"
+  },
+  "meta": {
+    "defaultTitle": "Page | NexaWeb Mali",
+    "defaultDescription": "NexaWeb Mali bɛ web solutions kura dilan Bamako.",
+    "pages": {
+      "home": { "title": "NexaWeb Mali — Web developer Bamako | WordPress, React, PHP", "description": "NexaWeb Mali bɛ WordPress sites, online boutiques ani web applications kura dilan Bamako." },
+      "services": { "title": "WordPress, React ani PHP web baara | NexaWeb Mali", "description": "An ka site vitrine, web applications ani maintenance baara lajɛ Bamako." },
+      "realisations": { "title": "Web baara | NexaWeb Mali", "description": "NexaWeb Mali ka web projects, applications ani digital solutions lajɛ." },
+      "about": { "title": "NexaWeb Mali kunnafoni | Web studio Bamako", "description": "NexaWeb Mali, a cɛkɔrɔ, a ɲɛfɛta ani web development ka baara Mali kɔnɔ." },
+      "contact": { "title": "Web project devis ɲini | NexaWeb Mali", "description": "I ka project kunnafoni di NexaWeb Mali ma, i ka site walima application devis ɲini." },
+      "legal": { "title": "Sariya kunnafoni | NexaWeb Mali", "description": "NexaWeb Mali ka sariya kunnafoni." },
+      "privacy": { "title": "Kunnafoni ɲɛnabɔli | NexaWeb Mali", "description": "NexaWeb Mali bɛ kunnafoni minw lajɛ ani kɛ waleyɔrɔ la." }
+    },
+    "projectTitle": "{{title}} | NexaWeb Mali ka baara"
+  },
+  "home": {
+    "eyebrow": "Web developer · Bamako, Mali",
+    "hero": "Mali digital, dilanni dunia ma.",
+    "intro": "WordPress sites, online boutiques ani React applications: web solutions sabati, ɲɛtaa ani yiriwali kama, baarakɛlaw, jɔyɔrɔlaw ani jɛɲɔgɔnya tonw ye.",
+    "quote": "Devis ɲini",
+    "viewProjects": "An ka baara lajɛ",
+    "positioningTitle": "Premium agence ni low-cost baara jugu tɛma, NexaWeb Mali bɛ yen.",
+    "positioningText": "Sugu la, agence caman ka sara ka bon kosɛbɛ walima low-cost baara tɛ sabati. NexaWeb Mali bɛ fɛɛrɛ wɛrɛ di: agile development studio, sara fɔlen ɲɛ, ani WordPress ni React/PHP kunnafoni walasa ka solutions sabati, lajɛko ani gɛlɛya tɔgɔ.",
+    "polesTitle": "Baara yɔrɔ saba, kɛlɛ kelen: quality",
+    "polesSubtitle": "A daminɛ ka taa maintenance ma.",
+    "buildTitle": "BUILD",
+    "buildText": "WordPress sites ani online boutiques: kaɲa, ɲɛ, ka sɛbɛnni kɛ ni nɔgɔya.",
+    "advancedTitle": "ADVANCED",
+    "advancedText": "Business applications ni dynamic interfaces kura, React ani PHP la.",
+    "runTitle": "RUN",
+    "runText": "Sécurité, performance, sauvegardes ani dépannage, walasa i ka site ka fisa.",
+    "seePole": "Baara lajɛ",
+    "projectsTitle": "An ka baara",
+    "projectsSubtitle": "An ka baara dɔ lajɛ.",
+    "demoBadge": "Démonstration project",
+    "caseStudy": "Project kunnafoni kalan",
+    "allProjects": "Baara bɛɛ lajɛ",
+    "contactTitle": "An ka kuma i ka project kɔrɔ",
+    "contactText": "Devis ɲɛ, mɔgɔ kelen i ka contact, ani sara fɔlen ɲɛ.",
+    "whatsapp": "WhatsApp"
+  },
+  "services": {
+    "title": "Baara",
+    "subtitle": "Baara yɔrɔ saba, kɛlɛ kelen: quality.",
+    "quote": "Devis ɲini",
+    "poles": {
+      "build": {
+        "title": "BUILD — Sites dilan minnu bɛ mɔgɔw sɔrɔ",
+        "intro": "WordPress sites ani online boutiques: kaɲa, ɲɛ, ka sɛbɛnni kɛ ni nɔgɔya.",
+        "items": [
+          { "heading": "WordPress sites professional", "text": "Site ɲɛ min bɛ i ka baara, i ka nafolo ani i ka kunnafoni yira." },
+          { "heading": "E-commerce", "text": "Online boutique walasa ka feere Bamako kɔfɛ, catalog min ka nɔgɔ ka sɛbɛn." },
+          { "heading": "Responsive interfaces", "text": "Pages minnu bɛ kɛ mobile ni écran belebele la." },
+          { "heading": "Mɔgɔw minnu bɛna faamu", "text": "Feerelaw, artisanw, service businesses ani associations." },
+          { "heading": "Technologies", "text": "WordPress · WooCommerce · HTML5 · CSS3 · Bootstrap · Laravel." },
+          { "heading": "Sara", "text": "Project specification kɔfɛ." }
+        ]
+      },
+      "advanced": {
+        "title": "ADVANCED — Applications kura dilan",
+        "intro": "Ni model bɛɛ tɛ se: business applications, interactive interfaces ani integrations minnu bɛ i ka organisation ka ɲɛ. An bɛ interface dilan ni React, server ni PHP.",
+        "items": [
+          { "heading": "React web applications", "text": "Single-page applications kaɲa ani interactive." },
+          { "heading": "Front-end development", "text": "Interfaces ɲɛ, accessible ani i ka identity ɲɛ." },
+          { "heading": "PHP back-end development", "text": "Databases, business logic ani extensions kura." },
+          { "heading": "APIs ani integrations", "text": "I ka site walima application jɛ i ka outils wɛrɛw la." },
+          { "heading": "Web solutions kura", "text": "I ka ɲini bɛ yen? An bɛ a lajɛ ani devis di." },
+          { "heading": "Mɔgɔw minnu bɛna faamu", "text": "Startups, project owners, agencies ani businesses minnu bɛ ɲini kɛrɛnkɛrɛnnen." },
+          { "heading": "Technologies", "text": "React · JavaScript · PHP · MySQL · Laravel." },
+          { "heading": "Sara", "text": "Journalier rate walima project specification kɔfɛ." }
+        ]
+      },
+      "run": {
+        "title": "RUN — I ka site kaɲa ani ka sabati",
+        "intro": "Site min bɛ online la, a mako bɛ mise à jour, sauvegardes, sécurité ani vitesse la. Abonnement kalo kalo bɛ i ma contact ni foyi tɛ se la.",
+        "items": [
+          { "heading": "WordPress maintenance ani sécurité", "text": "Mises à jour, sauvegardes, sécurité ani dépannage." },
+          { "heading": "Performance optimisation", "text": "Vitesse audit ani réglages walasa pages ka daɲɛ kaɲa." },
+          { "heading": "Mɔgɔw minnu bɛna faamu", "text": "Businesses minnu bɛ site la, u b'a fɛ ka sabati ani sécurité." },
+          { "heading": "Technologies", "text": "WordPress · PHP · MySQL." },
+          { "heading": "Sara", "text": "Abonnement kalo kalo: journalier rate. Dépannage ani audits: dɔgɔkun walima heure kɔfɛ." }
+        ]
+      }
+    }
+  },
+  "about": {
+    "title": "An ka kuma",
+    "intro": "NexaWeb Mali bɛ sites, applications ani digital solutions kura dilan businesses, entrepreneurs ani organisations kama.",
+    "storyTitle": "An ka tariku",
+    "story": "NexaWeb Mali daminɛ ni miiri nɔgɔ: Mali ka businesses ka digital tools sɔrɔ minnu bɛ kɛ ni international quality. A daminɛ Bamako ni web developer indépendant. A ɲinini ye ka fɔlɔ kɛ ni PME ni entrepreneurs ye, ka kɛ digital agence min bɛ baara kɛ Afrique ni diɲɛ bɛɛ la.",
+    "nameTitle": "Tɔgɔ min bɛ project kuma",
+    "nameNexa": "Connexion, generation kura, innovation ani ouverture internationale.",
+    "nameWeb": "An ka baara: web development.",
+    "nameMali": "An ka yɔrɔ local, an ka identity africaine ani an ka daminɛ yɔrɔ.",
+    "missionTitle": "Vision ani mission",
+    "mission": "Ka kɛ référence web engineering la Afrique de l’Ouest, ka Mali talent ka fisa diɲɛ bɛɛ la. Ka technologies kura bɛɛ di PME ni startups ma.",
+    "valuesTitle": "An ka valeurs",
+    "values": [
+      { "title": "Technical excellence", "text": "An bɛ coding practices ɲuman kɛ: code propre, sites kaɲa, sécurité ani accessibilité daminɛ kɔfɛ." },
+      { "title": "Transparency", "text": "I bɛ sara ani délai dɔn ka fɔlɔ, ani kunnafoni sɔrɔ étape bɛɛ la." },
+      { "title": "Agility", "text": "An bɛ technology ni project ɲiniw ka yɛlɛma la kaɲa." },
+      { "title": "Impact", "text": "Interface bɛɛ bɛ dilan walasa ka i ka objectif sɔrɔ: visibilité, contacts ani ventes." }
+    ],
+    "founderImageAlt": "M. BAH Aboubacrine — Founder ani full-stack web developer",
+    "portfolio": "N ka portfolio lajɛ",
+    "founderTitle": "M. BAH Aboubacrine — Founder ani full-stack web developer",
+    "founder": "M. BAH Aboubacrine bɛ business vision ni technical engineering jɛ. A bɛ projects design ani develop kɛ, maquette daminɛ ka taa mise en ligne ma."
+  },
+  "contact": {
+    "title": "Contact ani devis",
+    "subtitle": "An ka kuma i ka project kɔrɔ.",
+    "steps": ["I ka project", "I ka ɲini", "I ka kunnafoni"],
+    "stepProgress": "Etape {{current}} sur {{total}}: {{step}}",
+    "projectType": "Project fɛɛrɛ",
+    "choose": "Sugandi…",
+    "types": { "site": "Site vitrine", "app": "Web application" },
+    "description": "Kuma kunnafoni",
+    "delay": "Délai",
+    "budget": "Budget",
+    "budgetPlaceholder": "An bɛna kuma a kɔrɔ",
+    "name": "Tɔgɔ",
+    "email": "E-mail",
+    "phone": "Téléphone / WhatsApp",
+    "company": "Entreprise / organisation",
+    "required": "A ka kan",
+    "invalidEmail": "E-mail tɛ ɲɛ",
+    "back": "Kɔfɛ",
+    "next": "Ɲɛfɛ",
+    "submit": "Demande ci",
+    "submitting": "A bɛ ci…",
+    "submitError": "Ci tɛ se. I ka connexion lajɛ, ka segin a la.",
+    "success": "I ka demande sera. I bɛ se ka kuma an fɛ WhatsApp la fana:",
+    "writeWhatsApp": "Kuma an fɛ WhatsApp la",
+    "detailsTitle": "Contact kunnafoni",
+    "quoteMessage": "Bonjour NexaWeb Mali, n b’a fɛ ka devis ɲini.",
+    "unspecified": "A ma fɔ",
+    "toDiscuss": "An bɛna kuma a kɔrɔ",
+    "whatsappDetails": {
+      "projectType": "Project fɛɛrɛ",
+      "delay": "Délai",
+      "budget": "Budget",
+      "description": "Kuma kunnafoni",
+      "name": "Tɔgɔ",
+      "email": "E-mail",
+      "phone": "Téléphone / WhatsApp",
+      "company": "Entreprise / organisation"
+    }
+  },
+  "legal": {
+    "titles": { "mentions": "Sariya kunnafoni", "privacy": "Kunnafoni ɲɛnabɔli" },
+    "mentions": [
+      { "title": "Editeur", "text": "NexaWeb Mali, M. BAH Aboubacrine, Bamako, Mali." },
+      { "title": "Hébergement", "text": "Netlify" },
+      { "title": "Site web", "text": "www.nexawebmali.com" },
+      { "title": "Intellectual property", "text": "NexaWeb Mali ye textes, visuels, logos ani code kɔnɔntigi ye, ni a ma fɔ ko wɛrɛ. Reproduction tɛ se ni written permission tɛ. Réalisations bɛɛ ye u ka owners ta ye, u bɛ u jira ni u ka consent ye." },
+      { "title": "Responsabilité", "text": "NexaWeb Mali bɛ kunnafoni ɲɛ ani kura di, nka a tɛ guarantee ko a bɛɛ bɛ yen. Tɔgɔ wɛrɛw ka links bɛ di kunnafoni kama." },
+      { "title": "Credits", "text": "Conception ani développement: NexaWeb Mali. Fonts ani icons: FontAwesome ani Bootstrap." }
+    ],
+    "privacy": [
+      { "title": "Kunnafoni lajɛlen", "text": "Devis form bɛ i ka tɔgɔ, e-mail, téléphone/WhatsApp, project type, délai, budget ani description lajɛ. Netlify Forms bɛ demandes ɲɛnabɔ, ka u ci NexaWeb Mali ma walasa an ka jaabi." },
+      { "title": "Baara ani conservation", "text": "Kunnafoni bɛ mara waati min bɛ mako la i ka demande ɲɛnabɔ ni business relation kama. A tɛ feere walima di mɔgɔ wɛrɛ ma fɔ Netlify, an ka hosting ani forms provider." },
+      { "title": "I ka rights", "text": "I bɛ se ka i ka data lajɛ, yɛlɛma walima delete ɲini ni i bɛ aboubacrinebah@nexawebmali.com sɛbɛn." },
+      { "title": "Cookies", "text": "Site in tɛ tracking cookies kɛ. Cookies techniques minnu bɛ site ka baara kama dɔrɔn bɛ se ka kɛ." }
+    ],
+    "stackTitle": "Technology stack",
+    "stackDescription": "React, Vite, Bootstrap 5, JavaScript (ES6+), Vitest, React Router, i18next ani Sass.",
+    "hosting": "Hébergement: Netlify."
+  },
+  "realisations": {
+    "title": "An ka baara",
+    "subtitle": "An ka baara dɔ lajɛ.",
+    "demoExplanation": "NexaWeb Mali ye u dilan walasa ka an ka fɛɛrɛ ni finition yira.",
+    "productionExplanation": "baara ye minnu bɛ develop kɛ sisan.",
+    "filters": { "all": "Bɛɛ", "wordpress": "WordPress", "vitrine": "Site vitrine", "ecommerce": "E-commerce", "react": "React", "gestion": "Gestion" },
+    "demoBadge": "Démonstration project",
+    "productionBadge": "Project production la",
+    "caseStudy": "Project kunnafoni kalan",
+    "preview": "Aperçu",
+    "closePreview": "Datugu",
+    "pagination": "Pagination",
+    "previous": "Kɔfɛ",
+    "next": "Ɲɛfɛ",
+    "technologies": "Technologies:",
+    "contactTitle": "An ka kuma i ka project kɔrɔ",
+    "contactText": "Devis ɲɛ, mɔgɔ kelen i ka contact, ani sara fɔlen ɲɛ.",
+    "quote": "Devis ɲini",
+    "whatsapp": "WhatsApp"
+  },
+  "projectDetail": {
+    "caseStudy": "Project kunnafoni",
+    "gallery": "Galerie",
+    "previous": "Kɔfɛ",
+    "next": "Ɲɛfɛ",
+    "back": "← Segin an ka baara la",
+    "demoBadge": "Démonstration project",
+    "productionBadge": "Project production la",
+    "category": "Category",
+    "technologies": "Technologies",
+    "slide": "Slide {{current}} / {{total}}",
+    "sectionTitles": ["Daminɛ kunnafoni", "Gɛlɛyaw", "Solutions", "Kunnafoni laban"]
+  },
+  "notFound": { "message": "Page tɛ yen.", "home": "So" },
+  "maintenance": { "title": "Site bɛ maintenance la", "message": "An bɛna segin sɔrɔɔ." },
+  "projects": {
+    "nexaweb-mali-wordpress": {
+      "title": "NexaWeb Mali (WordPress)",
+      "desc": "Site vitrine ni navigation, portfolio baara ani devis form.",
+      "longDesc": "WordPress site min bɛ NexaWeb Mali ka services ani baara yira, walasa ka trust dilan ani demandes ɲuman sɔrɔ.",
+      "details": [
+        { "text": "NexaWeb Mali daminɛ waati la, a mako tun bɛ portfolio professional la walasa ka WordPress, React ani PHP kunnafoni yira local ni international prospects ma." },
+        { "text": "Site ka kan ka BUILD, ADVANCED ani RUN baara fɔ ɲɛ, technical skills yira, ani demandes ɲuman sɔrɔ." },
+        { "text": "WordPress theme kura ni Bootstrap, images optimized ani parcours responsive bɛ baara ni portfolio jɛ." },
+        { "text": "Case study bɛ Lighthouse score 80 kɔfɛ, pages kaɲa, load time secondes saba kɔnɔ, ani mobile responsive fɔ." }
+      ]
+    },
+    "nexaweb-mali-bootstrap": {
+      "title": "NexaWeb Mali (Bootstrap)",
+      "desc": "Bootstrap site vitrine min bɛ services ni devis form yira.",
+      "longDesc": "Site statique HTML, CSS ani Bootstrap la, min bɛ kɛ technical ani visual reference ye.",
+      "details": [
+        { "text": "NexaWeb Mali daminɛ Bamako la web development freelance ye, ni Africa ni diɲɛ clients ka kɛ ani front-end skills yira." },
+        { "text": "Site ka kan ka trust dilan, demandes sɔrɔ, ani design ɲɛ, kaɲa, accessible ani responsive yira." },
+        { "text": "Bootstrap theme kura, images optimized ani responsive presentation bɛ kɛ front-end foundation ye." },
+        { "text": "Case study bɛ Lighthouse score 90 kɔfɛ, load time secondes fila kɔnɔ ani mobile responsiveness fɔ." }
+      ]
+    },
+    "afrique-artisanat": {
+      "title": "Artisanat boutique",
+      "desc": "Online boutique artisanat atelier kama.",
+      "longDesc": "Laravel, Bootstrap ani MySQL boutique ni catalogue, cart, commande ani commande suivi.",
+      "details": [
+        { "text": "Boutique fictive bɛ West African artisans ka produits yira, ka artisan jɛ produit ma, ani commandes online sɔrɔ. A fana ye Laravel demonstration application ye." },
+        { "text": "Mobile-first parcours, local payments simulation ani stock contrôle bɛ kɛ walasa commandes ka tɛmɛ stock kan." },
+        { "text": "Laravel services bɛ session cart ani transactional commandes ɲɛnabɔ; Bootstrap interface bɛ client ni admin yɔrɔw di." },
+        { "text": "Démonstration kɔnɔ, catalogue filtrable, checkout, client area, back-office, tests ani documentation bɛ yen." }
+      ]
+    },
+    "association-jigi": {
+      "title": "Association Jigi",
+      "desc": "Single-page application walasa ka dons suivi kɛ.",
+      "longDesc": "React application don tracking kama, ni dashboard, donors, campaigns ani beneficiaries; Laravel API bɛ a lajɛ.",
+      "details": [
+        { "text": "Jigi ye association fictive ye min bɛ dons ni devises caman lajɛ, ka utilisations suivi kɛ ani transparency di donors ma." },
+        { "text": "Mobile-first app bɛ CFA, dollar ni euro separaré, balances ɲɛ fɔ, ani access role kelen kelen ma di." },
+        { "text": "React ani TypeScript bɛ interface dilan; Laravel/MySQL API bɛ authentication, roles ani business rules ɲɛnabɔ." },
+        { "text": "Concept kɔnɔ dons, dépenses, currency dashboards, campaigns, CSV exports ani donor read-only area bɛ yen." }
+      ]
+    },
+    "nexastock": {
+      "title": "NexaStock",
+      "desc": "Stock management kama small businesses minnu bɛ cahiers walima spreadsheets kɛ.",
+      "longDesc": "Stock management concept kama small businesses: articles, categories, suppliers, movements ani reports.",
+      "details": [
+        { "text": "NexaStock bɛ boutiques, distributors ani workshops ka stock suivi problèmes ɲɛnabɔ, minnu bɛ cahiers ani spreadsheets kɛ." },
+        { "text": "Concept bɛ quantities traceability, movement history, businesses ka separation ani mobile-first usage fɔ." },
+        { "text": "Laravel/MySQL design bɛ atomic transactions, stock movements immutable, audit log ani access roles four di." },
+        { "text": "MVP scope bɛ modules 11, user journeys five ani Bamako pilot testing acceptance criteria fɔ." }
+      ]
+    },
+    "nexagestion": {
+      "title": "NexaGestion",
+      "desc": "Commercial management kama PME.",
+      "longDesc": "Business management concept kama sales, purchases, customers, expenses ani reports.",
+      "details": [
+        { "text": "NexaGestion bɛ customers, sales, purchases, inventory ani expenses kunnafoni kelen yɔrɔ la lajɛ walasa outils séparés ka tɛmɛ." },
+        { "text": "Concept bɛ duplicate entry dɔgɔya, operations suivi ani manager ka activité lajɛ fɔ." },
+        { "text": "Laravel/MySQL solution bɛ business entities, transactions, immutable movements, audit log ani access roles four di." },
+        { "text": "MVP scope bɛ modules 11, user journeys ani acceptance criteria Bamako real users fɛ testing kama fɔ." }
+      ]
+    },
+    "garagemoderne": {
+      "title": "Garage Moderne",
+      "desc": "Auto repair garage ka business management.",
+      "longDesc": "Garage management concept: repairs, purchases, customers, insurance, expenses ani reports.",
+      "details": [
+        { "text": "Concept bɛ workshops ka problems ɲɛnabɔ UEMOA/CEMAC: spare parts loss, repair history dɔgɔ, customer credit ani communication tɛ kelen ye." },
+        { "text": "A bɛ customers, suppliers, parts, repairs ani purchases kelen yɔrɔ la lajɛ, duplicate entry dɔgɔya ani managers ka visibility fɔ." },
+        { "text": "Proposed product bɛ live dashboard, mobile repair orders, multi-currency invoice, vehicle history ani customer notifications di." },
+        { "text": "MVP scope bɛ modules 11, user journeys ani Bamako garages validation criteria fɔ." }
+      ]
+    },
+    "hotel": {
+      "title": "Hotel complexes",
+      "desc": "Hotels ani hotel groups management.",
+      "longDesc": "Hotel management concept: reception, purchases, guests, rooms, expenses, restaurants, pools ani reports.",
+      "details": [
+        { "text": "Concept bɛ hotel systems ka fragmentation ɲɛnabɔ, public website ani internal tools minnu tɛ bɛɛ jɛ." },
+        { "text": "Platform bɛ online travel agencies ka reliance dɔgɔya, stock shortages fɛ, check-in kaɲa ani sites caman support." },
+        { "text": "Laravel mobile-first platform bɛ direct booking, CRM, billing, stock ani multi-site staff management jɛ." },
+        { "text": "Case study bɛ MVP scope ani Bamako hotel users validation criteria fɔ." }
+      ]
+    },
+    "supermarche": {
+      "title": "SuguPro",
+      "desc": "Supermarket management software.",
+      "longDesc": "Supermarket management concept: reception, purchases, customers, products, expenses, payments ani reports.",
+      "details": [
+        { "text": "Concept bɛ retail baara ɲɛnabɔ minnu bɛ cash notebooks, mental arithmetic ani spreadsheets minnu bɛ WhatsApp la ci." },
+        { "text": "A bɛ stockouts, surstock, expiry, customer credit suivi, disconnected tills ani margin visibility dɔgɔya fɔ." },
+        { "text": "Modules bɛ point of sale, products/stock, purchases, suppliers, customer credit, notifications, roles ani reporting kɛ." },
+        { "text": "Case study bɛ MVP core modules, user journeys ani real users validation criteria fɔ." }
+      ]
+    }
+  }
+}

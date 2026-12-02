@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "npm run optimize:images",
+    "postbuild": "npm run optimize:images",
     "optimize:images": "node scripts/optimize-images.mjs",
     "build": "vite build",
     "preview": "vite preview",

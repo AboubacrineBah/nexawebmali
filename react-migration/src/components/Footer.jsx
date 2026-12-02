@@ -2,38 +2,39 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { SITE } from '../data/site.js';
 
-export default function Footer() {
+export default function Footer({ lang = 'fr' }) {
   const { t } = useTranslation();
   const year = new Date().getFullYear();
+  const prefix = lang === 'fr' ? '' : `/${lang}`;
   return (
     <footer className="nx-footer pt-5 pb-4">
       <div className="container">
         <div className="row gy-4">
           <div className="col-md-6 col-lg-4">
             <span className="nx-word">NexaWeb<small>MALI</small></span>
-            <p className="mt-3">Le digital malien, pensé pour le monde.</p>
-            <p className="mt-3">Développement web depuis Bamako : sites WordPress, applications React et maintenance.</p>
+            <p className="mt-3">{t('app.footer.tagline')}</p>
+            <p className="mt-3">{t('app.footer.description')}</p>
           </div>
           <div className="col-6 col-lg-2">
-            <h2>Navigation</h2>
+            <h2>{t('app.footer.navigation')}</h2>
             <ul className="list-unstyled">
-              <li><Link to="/">Accueil</Link></li>
-              <li><Link to="/a-propos">À propos</Link></li>
-              <li><Link to="/services">Services</Link></li>
-              <li><Link to="/realisations">Réalisations</Link></li>
-              <li><Link to="/contact">Contact</Link></li>
+              <li><Link to={`${prefix}/`}>{t('app.footer.home')}</Link></li>
+              <li><Link to={`${prefix}/a-propos`}>{t('app.footer.about')}</Link></li>
+              <li><Link to={`${prefix}/services`}>{t('app.footer.services')}</Link></li>
+              <li><Link to={`${prefix}/realisations`}>{t('app.footer.realisations')}</Link></li>
+              <li><Link to={`${prefix}/contact`}>{t('app.footer.contact')}</Link></li>
             </ul>
           </div>
           <div className="col-6 col-lg-3">
-            <h2>Services</h2>
+            <h2>{t('app.footer.servicesTitle')}</h2>
             <ul className="list-unstyled">
-              <li><Link to="/services#build">BUILD</Link></li>
-              <li><Link to="/services#advanced">ADVANCED</Link></li>
-              <li><Link to="/services#run">RUN</Link></li>
+              <li><Link to={`${prefix}/services#build`}>{t('app.footer.build')}</Link></li>
+              <li><Link to={`${prefix}/services#advanced`}>{t('app.footer.advanced')}</Link></li>
+              <li><Link to={`${prefix}/services#run`}>{t('app.footer.run')}</Link></li>
             </ul>
           </div>
           <div className="col-lg-3">
-            <h2>Contact</h2>
+            <h2>{t('app.footer.contactTitle')}</h2>
             <address className="mb-0">
               {SITE.address}<br />
               <a href={`mailto:${SITE.email}`}>{SITE.email}</a><br />
@@ -43,7 +44,7 @@ export default function Footer() {
           </div>
         </div>
         <hr className="my-4" />
-        <p className="small mb-0">© {year} NexaWeb Mali. <Link to="/mentions-legales">Mentions légales</Link> et <Link to="/confidentialite">confidentialité</Link>.</p>
+        <p className="small mb-0">© {year} NexaWeb Mali. <Link to={`${prefix}/mentions-legales`}>{t('app.footer.legal')}</Link> · <Link to={`${prefix}/confidentialite`}>{t('app.footer.privacy')}</Link>.</p>
       </div>
     </footer>
   );

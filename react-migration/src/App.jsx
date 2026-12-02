@@ -1,6 +1,9 @@
 import { BrowserRouter, Routes, Route, useParams, useLocation } from 'react-router-dom';
 import { lazy, Suspense, useEffect, useState } from 'react';
+import i18n from './i18n.js';
 import Layout from './components/Layout.jsx';
+import { PROJECTS, localizeProject } from './data/projects.js';
+import { useTranslation } from 'react-i18next';
 
 const Home = lazy(() => import('./pages/Home.jsx'));
 const Services = lazy(() => import('./pages/Services.jsx'));
@@ -18,6 +21,8 @@ function Page() {
   const { lang, '*': splat } = useParams();
   const l = lang && LANGS.includes(lang) ? lang : 'fr';
   const path = splat || '';
+  if (!lang || !LANGS.includes(lang)) return <NotFound lang="fr" />;
+  if (!path) return <Home lang={l} />;
   if (path === 'services') return <Services lang={l} />;
   if (path.startsWith('realisations/')) return <ProjectDetail lang={l} />;
   if (path === 'realisations') return <Realisations lang={l} />;
@@ -31,25 +36,34 @@ function Page() {
 
 function PageMetadata() {
   const location = useLocation();
+  const { t, i18n: activeI18n } = useTranslation();
 
   useEffect(() => {
     const path = location.pathname;
-    const metadata = {
-      '/': ['NexaWeb Mali — Développeur web à Bamako | WordPress, React, PHP', 'NexaWeb Mali conçoit des sites WordPress, boutiques e-commerce et applications web sur mesure à Bamako.'],
-      '/services': ['Services web WordPress, React et PHP | NexaWeb Mali', 'Découvrez nos offres de sites vitrines, applications web sur mesure et maintenance web à Bamako.'],
-      '/realisations': ['Réalisations web | NexaWeb Mali', 'Découvrez les projets web, applications et solutions digitales réalisés ou démontrés par NexaWeb Mali.'],
-      '/a-propos': ['À propos de NexaWeb Mali | Studio web à Bamako', 'Découvrez NexaWeb Mali, son fondateur, sa vision et ses engagements pour le développement web au Mali.'],
-      '/contact': ['Demander un devis web | NexaWeb Mali', 'Présentez votre projet à NexaWeb Mali et obtenez un devis pour votre site ou application.'],
-      '/mentions-legales': ['Mentions légales | NexaWeb Mali', 'Informations légales concernant NexaWeb Mali.'],
-      '/confidentialite': ['Politique de confidentialité | NexaWeb Mali', 'Informations sur les données collectées et utilisées par NexaWeb Mali.'],
+    const localizedPath = path.replace(/^\/(fr|en|bm|zh|ru)(?=\/|$)/, '') || '/';
+    const pageKeys = {
+      '/': 'home',
+      '/services': 'services',
+      '/realisations': 'realisations',
+      '/a-propos': 'about',
+      '/contact': 'contact',
+      '/mentions-legales': 'legal',
+      '/confidentialite': 'privacy',
     };
-    const [title, description] = metadata[path] || [
-      'Page | NexaWeb Mali',
-      'NexaWeb Mali conçoit des solutions web modernes à Bamako.',
-    ];
+    const projectSlug = localizedPath.match(/^\/realisations\/([^/]+)$/)?.[1];
+    const project = PROJECTS.find((item) => item.slug === projectSlug);
+    const localizedProject = project ? localizeProject(project, activeI18n) : null;
+    const pageKey = pageKeys[localizedPath];
+    const title = localizedProject
+      ? t('app.meta.projectTitle', { title: localizedProject.title })
+      : t(pageKey ? `app.meta.pages.${pageKey}.title` : 'app.meta.defaultTitle');
+    const description = localizedProject
+      ? localizedProject.desc
+      : t(pageKey ? `app.meta.pages.${pageKey}.description` : 'app.meta.defaultDescription');
 
     document.title = title;
-    document.documentElement.lang = 'fr';
+    const langMatch = path.match(/^\/(fr|en|bm|zh|ru)(?:\/|$)/);
+    document.documentElement.lang = langMatch ? langMatch[1] : 'fr';
 
     const setMeta = (selector, attribute, value) => {
       let element = document.head.querySelector(selector);
@@ -73,13 +87,25 @@ function PageMetadata() {
       document.head.appendChild(canonical);
     }
     canonical.setAttribute('href', `https://nexawebmali.com${path}`);
-  }, [location.pathname]);
+  }, [activeI18n, location.pathname, t]);
 
   return null;
 }
 
+function LoadingFallback() {
+  const { t } = useTranslation();
+  return <div className="container py-5" role="status">{t('app.common.loading')}</div>;
+}
+
 function AppContent() {
   const [maintenanceEnabled, setMaintenanceEnabled] = useState(null);
+  const location = useLocation();
+  const langMatch = location.pathname.match(/^\/(fr|en|bm|zh|ru)(?:\/|$)/);
+  const lang = langMatch ? langMatch[1] : 'fr';
+
+  useEffect(() => {
+    i18n.changeLanguage(lang);
+  }, [lang]);
 
   useEffect(() => {
     let cancelled = false;
@@ -109,12 +135,12 @@ function AppContent() {
   }, []);
 
   if (maintenanceEnabled === null) {
-    return <div className="container py-5" role="status">Chargement…</div>;
+    return <LoadingFallback />;
   }
 
   if (maintenanceEnabled) {
     return (
-      <Suspense fallback={<div className="container py-5" role="status">Chargement…</div>}>
+      <Suspense fallback={<LoadingFallback />}>
         <Maintenance />
       </Suspense>
     );
@@ -123,7 +149,7 @@ function AppContent() {
   return (
     <>
       <PageMetadata />
-      <Suspense fallback={<div className="container py-5">Chargement…</div>}>
+      <Suspense fallback={<LoadingFallback />}>
         <Routes>
           <Route path="/" element={<Home lang="fr" />} />
           <Route path="/a-propos" element={<APropos lang="fr" />} />
@@ -134,6 +160,7 @@ function AppContent() {
           <Route path="/contact" element={<Contact lang="fr" />} />
           <Route path="/realisations/:slug" element={<ProjectDetail lang="fr" />} />
           <Route path="/:lang/realisations/:slug" element={<ProjectDetail />} />
+          <Route path="/:lang" element={<Page />} />
           <Route path="/:lang/*" element={<Page />} />
           <Route path="*" element={<NotFound lang="fr" />} />
         </Routes>

@@ -1,5 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
+import '../i18n.js';
 import ProjectDetail from '../pages/ProjectDetail.jsx';
 
 test('Affiche une étude de cas pour un projet valide', async () => {
