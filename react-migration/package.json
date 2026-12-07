@@ -5,9 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "postbuild": "npm run optimize:images",
     "optimize:images": "node scripts/optimize-images.mjs",
-    "build": "vite build",
+    "build": "node scripts/generate-sitemap.mjs && node scripts/optimize-images.mjs public/assets/images && vite build",
     "preview": "vite preview",
     "test": "vitest",
     "test:run": "vitest run",

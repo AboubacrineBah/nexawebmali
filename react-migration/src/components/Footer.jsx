@@ -6,6 +6,9 @@ export default function Footer({ lang = 'fr' }) {
   const { t } = useTranslation();
   const year = new Date().getFullYear();
   const prefix = lang === 'fr' ? '' : `/${lang}`;
+  const openCookiePreferences = () => {
+    window.dispatchEvent(new Event('nexa:open-cookie-preferences'));
+  };
   return (
     <footer className="nx-footer pt-5 pb-4">
       <div className="container">
@@ -44,7 +47,9 @@ export default function Footer({ lang = 'fr' }) {
           </div>
         </div>
         <hr className="my-4" />
-        <p className="small mb-0">© {year} NexaWeb Mali. <Link to={`${prefix}/mentions-legales`}>{t('app.footer.legal')}</Link> · <Link to={`${prefix}/confidentialite`}>{t('app.footer.privacy')}</Link>.</p>
+        <p className="small mb-0">
+          © {year} NexaWeb Mali. <Link to={`${prefix}/mentions-legales`}>{t('app.footer.legal')}</Link> · <Link to={`${prefix}/confidentialite`}>{t('app.footer.privacy')}</Link> · <button type="button" className="nx-cookie-settings-link" onClick={openCookiePreferences}>{t('app.consent.manage')}</button>
+        </p>
       </div>
     </footer>
   );

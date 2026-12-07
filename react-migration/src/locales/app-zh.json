@@ -176,6 +176,14 @@
       "company": "公司 / 组织"
     }
   },
+  "consent": {
+    "title": "您的 Cookie 选择",
+    "description": "仅在您同意后，我们才会使用统计分析 Cookie。您可以拒绝或随时更改选择。",
+    "accept": "全部接受",
+    "refuse": "全部拒绝",
+    "manage": "管理 Cookie",
+    "privacy": "阅读隐私政策"
+  },
   "legal": {
     "titles": { "mentions": "法律声明", "privacy": "隐私" },
     "mentions": [
@@ -190,7 +198,7 @@
       { "title": "收集的数据", "text": "报价表单会收集姓名、电子邮箱、电话/WhatsApp、项目类型、时间安排、预算和项目说明。请求由表单服务商 Netlify Forms 处理，然后发送给 NexaWeb Mali 以便回复。" },
       { "title": "使用与保存", "text": "数据仅在处理请求和相关商业联系所需期间保存。除托管和表单处理服务商 Netlify 外，不会出售或分享给其他方。" },
       { "title": "您的权利", "text": "您可以发送邮件至 aboubacrinebah@nexawebmali.com，申请访问、更正或删除您的数据。" },
-      { "title": "Cookie", "text": "本网站不使用跟踪 Cookie。仅可能设置网站运行所必需的技术 Cookie。" }
+      { "title": "Cookie 与访问统计", "text": "只有在您接受统计分析 Cookie 后，才会加载 Google Analytics 4。启用后，Google 会收到访问页面、技术信息和使用统计。IP 地址会进行匿名化处理。您的选择会保存在浏览器本地存储中，以免每次访问都询问。您可随时通过“管理 Cookie”撤回同意。未同意时不会加载任何 Google 跟踪 Cookie。" }
     ],
     "stackTitle": "技术栈",
     "stackDescription": "React、Vite、Bootstrap 5、JavaScript (ES6+)、Vitest、React Router、i18next 和 Sass。",

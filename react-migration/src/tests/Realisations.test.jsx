@@ -25,6 +25,6 @@ test('Aperçu accessible : place le focus, le piège et le restaure à la fermet
   expect(document.activeElement).toHaveTextContent('Fermer');
 
   fireEvent.keyDown(document, { key: 'Escape' });
-  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  expect(screen.queryByRole('dialog', { name: /NexaWeb MALI \(WordPress\)/i })).not.toBeInTheDocument();
   expect(document.activeElement).toBe(previewButton);
 });

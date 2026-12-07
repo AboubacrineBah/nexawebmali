@@ -176,6 +176,14 @@
       "company": "Entreprise / organisation"
     }
   },
+  "consent": {
+    "title": "I ka cookies sugandili",
+    "description": "An bɛ cookies baarakɛ walasa ka site ka baara faamu, nka i ka yamaruya kɔ kan. I bɛ se ka ban walima ka i ka sugandi yɛlɛma tuma bɛɛ.",
+    "accept": "Bɛɛ sɔn",
+    "refuse": "Bɛɛ bana",
+    "manage": "Cookies ɲɛnabɔ",
+    "privacy": "Privacy sariya kalan"
+  },
   "legal": {
     "titles": { "mentions": "Sariya kunnafoni", "privacy": "Kunnafoni ɲɛnabɔli" },
     "mentions": [
@@ -190,7 +198,7 @@
       { "title": "Kunnafoni lajɛlen", "text": "Devis form bɛ i ka tɔgɔ, e-mail, téléphone/WhatsApp, project type, délai, budget ani description lajɛ. Netlify Forms bɛ demandes ɲɛnabɔ, ka u ci NexaWeb Mali ma walasa an ka jaabi." },
       { "title": "Baara ani conservation", "text": "Kunnafoni bɛ mara waati min bɛ mako la i ka demande ɲɛnabɔ ni business relation kama. A tɛ feere walima di mɔgɔ wɛrɛ ma fɔ Netlify, an ka hosting ani forms provider." },
       { "title": "I ka rights", "text": "I bɛ se ka i ka data lajɛ, yɛlɛma walima delete ɲini ni i bɛ aboubacrinebah@nexawebmali.com sɛbɛn." },
-      { "title": "Cookies", "text": "Site in tɛ tracking cookies kɛ. Cookies techniques minnu bɛ site ka baara kama dɔrɔn bɛ se ka kɛ." }
+      { "title": "Cookies ani mesures", "text": "Google Analytics 4 tɛ don fo ni i ye analytics cookies sɔn. Ni a daminɛna, Google bɛ pages minnu filɛ, technical data ani statistics sɔrɔ. IP address bɛ anonymisé. I ka sugandi bɛ mara i ka navigateur ka local storage kɔnɔ walasa ka ɲininka tuma o tuma. I bɛ se ka i ka yamaruya ɲɛnamaya ni « Cookies ɲɛnabɔ » ye. Ni yamaruya tɛ, Google tracking cookies si tɛ don." }
     ],
     "stackTitle": "Technology stack",
     "stackDescription": "React, Vite, Bootstrap 5, JavaScript (ES6+), Vitest, React Router, i18next ani Sass.",

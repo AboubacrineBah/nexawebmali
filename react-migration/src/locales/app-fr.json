@@ -199,6 +199,14 @@
       "company": "Entreprise / organisation"
     }
   },
+  "consent": {
+    "title": "Vos choix concernant les cookies",
+    "description": "Nous utilisons des cookies de mesure d’audience uniquement avec votre accord. Vous pouvez les refuser ou modifier votre choix à tout moment.",
+    "accept": "Tout accepter",
+    "refuse": "Tout refuser",
+    "manage": "Gérer les cookies",
+    "privacy": "Lire la politique de confidentialité"
+  },
   "legal": {
     "titles": { "mentions": "Mentions légales", "privacy": "Confidentialité" },
     "mentions": [
@@ -213,7 +221,7 @@
       { "title": "Données collectées", "text": "Le formulaire de devis collecte votre nom, e-mail, téléphone/WhatsApp, type de projet, délai, budget et description. Les demandes sont traitées par Netlify Forms, notre prestataire, puis transmises à NexaWeb Mali pour répondre à votre demande." },
       { "title": "Usage et conservation", "text": "Les données sont conservées le temps nécessaire au traitement de votre demande et à la relation commerciale. Elles ne sont pas vendues ni partagées avec des tiers autres que Netlify, notre prestataire d’hébergement et de traitement des formulaires." },
       { "title": "Vos droits", "text": "Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à aboubacrinebah@nexawebmali.com." },
-      { "title": "Cookies", "text": "Ce site n'utilise pas de cookies de suivi. Seuls des cookies techniques nécessaires au fonctionnement peuvent être déposés." }
+      { "title": "Cookies et mesure d’audience", "text": "Google Analytics 4 n’est chargé que si vous acceptez les cookies de mesure d’audience. Lorsqu’il est activé, Google reçoit les pages consultées, des données techniques et des statistiques d’utilisation. La mesure utilise une adresse IP anonymisée. Votre choix est enregistré dans le stockage local de votre navigateur pour ne pas vous redemander à chaque visite. Vous pouvez retirer votre consentement à tout moment avec « Gérer les cookies ». Sans consentement, aucun cookie de suivi Google n’est chargé." }
     ],
     "stackTitle": "Stack technologique",
     "stackDescription": "React, Vite, Bootstrap 5, JavaScript (ES6+), Vitest, React Router, i18next, Sass.",

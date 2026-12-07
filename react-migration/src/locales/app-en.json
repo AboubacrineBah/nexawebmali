@@ -176,6 +176,14 @@
       "company": "Company / organization"
     }
   },
+  "consent": {
+    "title": "Your cookie choices",
+    "description": "We use analytics cookies only with your consent. You may refuse them or change your choice at any time.",
+    "accept": "Accept all",
+    "refuse": "Reject all",
+    "manage": "Manage cookies",
+    "privacy": "Read the privacy policy"
+  },
   "legal": {
     "titles": { "mentions": "Legal notice", "privacy": "Privacy" },
     "mentions": [
@@ -190,7 +198,7 @@
       { "title": "Data collected", "text": "The quote form collects your name, email, phone/WhatsApp number, project type, timeline, budget and description. Requests are processed by our provider, Netlify Forms, and then sent to NexaWeb Mali so we can respond." },
       { "title": "Use and retention", "text": "Data is kept for as long as needed to handle your request and the resulting business relationship. It is not sold or shared with parties other than Netlify, our hosting and form-processing provider." },
       { "title": "Your rights", "text": "You may request access to, correction or deletion of your data by writing to aboubacrinebah@nexawebmali.com." },
-      { "title": "Cookies", "text": "This website does not use tracking cookies. Only technical cookies required for operation may be set." }
+      { "title": "Cookies and analytics", "text": "Google Analytics 4 is loaded only if you accept analytics cookies. When enabled, Google receives visited pages, technical data and usage statistics. IP addresses are anonymised. Your choice is stored in your browser’s local storage so it is not requested on every visit. You can withdraw consent at any time with “Manage cookies”. Without consent, no Google tracking cookie is loaded." }
     ],
     "stackTitle": "Technology stack",
     "stackDescription": "React, Vite, Bootstrap 5, JavaScript (ES6+), Vitest, React Router, i18next and Sass.",

@@ -40,6 +40,10 @@ function PageMetadata() {
 
   useEffect(() => {
     const path = location.pathname;
+    const frPrefix = path.match(/^\/fr(?=\/|$)/);
+    const canonicalPath = frPrefix
+      ? (path.replace(/^\/fr(?=\/|$)/, '') || '/')
+      : path;
     const localizedPath = path.replace(/^\/(fr|en|bm|zh|ru)(?=\/|$)/, '') || '/';
     const pageKeys = {
       '/': 'home',
@@ -78,7 +82,7 @@ function PageMetadata() {
     setMeta('meta[name="description"]', 'name', description);
     setMeta('meta[property="og:title"]', 'property', title);
     setMeta('meta[property="og:description"]', 'property', description);
-    setMeta('meta[property="og:url"]', 'property', `https://nexawebmali.com${path}`);
+    setMeta('meta[property="og:url"]', 'property', `https://nexawebmali.com${canonicalPath}`);
 
     let canonical = document.head.querySelector('link[rel="canonical"]');
     if (!canonical) {
@@ -86,7 +90,34 @@ function PageMetadata() {
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', `https://nexawebmali.com${path}`);
+    canonical.setAttribute('href', `https://nexawebmali.com${canonicalPath}`);
+
+    const hreflangLinks = document.head.querySelectorAll('link[data-nexa-hreflang]');
+    hreflangLinks.forEach((link) => link.remove());
+
+    const localeAlternates = [
+      { language: 'fr', prefix: '' },
+      { language: 'en', prefix: '/en' },
+      { language: 'bm', prefix: '/bm' },
+      { language: 'zh-Hans', prefix: '/zh' },
+      { language: 'ru', prefix: '/ru' },
+    ];
+
+    localeAlternates.forEach(({ language, prefix }) => {
+      const alternate = document.createElement('link');
+      alternate.rel = 'alternate';
+      alternate.hreflang = language;
+      alternate.dataset.nexaHreflang = 'true';
+      alternate.href = `https://nexawebmali.com${prefix}${localizedPath === '/' ? '/' : localizedPath}`;
+      document.head.appendChild(alternate);
+    });
+
+    const defaultAlternate = document.createElement('link');
+    defaultAlternate.rel = 'alternate';
+    defaultAlternate.hreflang = 'x-default';
+    defaultAlternate.dataset.nexaHreflang = 'true';
+    defaultAlternate.href = `https://nexawebmali.com${localizedPath === '/' ? '/' : localizedPath}`;
+    document.head.appendChild(defaultAlternate);
   }, [activeI18n, location.pathname, t]);
 
   return null;

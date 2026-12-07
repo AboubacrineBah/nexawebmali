@@ -1,6 +1,7 @@
 import { render, screen, fireEvent } from '@testing-library/react';
 import { vi } from 'vitest';
 import App from '../App.jsx';
+import { SITE } from '../data/site.js';
 
 afterEach(() => {
   vi.restoreAllMocks();
@@ -47,6 +48,11 @@ test('Charge une page localisée directe avec sa langue et ses liens', async () 
   expect(await screen.findByText('Three pillars, one quality standard.')).toBeInTheDocument();
   expect(document.documentElement).toHaveAttribute('lang', 'en');
   expect(screen.getAllByRole('link', { name: /Contact/i }).every((link) => link.getAttribute('href') === '/en/contact')).toBe(true);
+  expect(document.head.querySelector('link[hreflang="fr"]')).toHaveAttribute('href', 'https://nexawebmali.com/services');
+  expect(document.head.querySelector('link[hreflang="bm"]')).toHaveAttribute('href', 'https://nexawebmali.com/bm/services');
+  expect(document.head.querySelector('link[hreflang="zh-Hans"]')).toHaveAttribute('href', 'https://nexawebmali.com/zh/services');
+  expect(document.head.querySelector('link[hreflang="x-default"]')).toHaveAttribute('href', 'https://nexawebmali.com/services');
+  expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute('href', 'https://nexawebmali.com/en/services');
 });
 
 test('Affiche la page 404 sur une route inconnue', async () => {
@@ -60,4 +66,8 @@ test('Affiche les mentions légales sur leur route', async () => {
   await renderAppWithoutMaintenance();
   expect(await screen.findByRole('heading', { level: 1, name: /Mentions légales/i })).toBeInTheDocument();
   expect(await screen.findByText(/Hébergement : Netlify/i)).toBeInTheDocument();
+});
+
+test('Utilise un numéro WhatsApp valide dans les liens', () => {
+  expect(SITE.whatsapp).toMatch(/^[0-9]{8,15}$/);
 });

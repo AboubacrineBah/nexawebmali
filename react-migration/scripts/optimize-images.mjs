@@ -1,8 +1,11 @@
-import { readdir, copyFile, rm } from 'node:fs/promises';
+import { readdir, rm } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 import path from 'node:path';
 import sharp from 'sharp';
 
-const imagesDirectory = path.resolve('dist/assets/images');
+const imagesDirectory = path.resolve(process.argv[2] || 'dist/assets/images');
+const execFileAsync = promisify(execFile);
 
 async function getWebpFiles(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -22,6 +25,8 @@ async function getWebpFiles(directory) {
 
 const files = await getWebpFiles(imagesDirectory);
 let optimizedCount = 0;
+let resizedCount = 0;
+let skippedCount = 0;
 
 for (const file of files) {
   const temporaryFile = `${file}.optimized`;
@@ -29,18 +34,33 @@ for (const file of files) {
   try {
     const metadata = await sharp(file).metadata();
     const needsResize = metadata.width && metadata.width > 1600;
+    if (!needsResize) continue;
 
-    let pipeline = sharp(file);
-    if (needsResize) pipeline = pipeline.resize({ width: 1600, withoutEnlargement: true });
-
-    await pipeline.webp({ quality: 78, effort: 6 }).toFile(temporaryFile);
-    await copyFile(temporaryFile, file);
-    await rm(temporaryFile);
-    optimizedCount += 1;
+    try {
+      const { stdout } = await execFileAsync(
+        process.execPath,
+        ['scripts/resize-image.mjs', file],
+        { cwd: path.resolve('.'), windowsHide: true }
+      );
+      const result = JSON.parse(stdout.trim());
+      if (result.optimized) {
+        optimizedCount += 1;
+        resizedCount += 1;
+      } else if (result.error) {
+        skippedCount += 1;
+        console.warn(`Skipped image: ${file} (${result.error})`);
+      } else {
+        skippedCount += 1;
+      }
+    } catch (error) {
+      skippedCount += 1;
+      console.warn(`Skipped image: ${file} (${error.code || error.message})`);
+    }
   } catch (error) {
     await rm(temporaryFile, { force: true }).catch(() => {});
-    console.warn(`Skipped locked or unavailable image: ${file} (${error.code || error.message})`);
+    skippedCount += 1;
+    console.warn(`Skipped image: ${file} (${error.code || error.message})`);
   }
 }
 
-console.log(`Optimized ${optimizedCount} WebP images.`);
+console.log(`Processed ${files.length} WebP images: ${optimizedCount} optimized, ${resizedCount} resized, ${skippedCount} skipped.`);

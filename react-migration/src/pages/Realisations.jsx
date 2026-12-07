@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import Layout from '../components/Layout.jsx';
 import { PROJECTS, localizeProject } from '../data/projects.js';
+import { SITE } from '../data/site.js';
 
 const BASE = import.meta.env.BASE_URL;
 const CATS = ['all', 'wordpress', 'vitrine', 'ecommerce', 'react', 'gestion'];
@@ -188,7 +189,7 @@ export default function Realisations({ lang = 'fr' }) {
                 <p className="nx-muted">{t('app.realisations.contactText')}</p>
                 <div className="d-flex flex-wrap gap-3 mt-3">
                   <Link to={`${prefix}/contact`} className="btn btn-nx btn-lg">{t('app.realisations.quote')}</Link>
-                  <a className="btn btn-outline-nx btn-lg" href="https://wa.me/22382890992" target="_blank" rel="noopener noreferrer">
+                  <a className="btn btn-outline-nx btn-lg" href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener noreferrer">
                     <i className="bi bi-whatsapp me-2"></i>{t('app.realisations.whatsapp')}
                   </a>
                 </div>
