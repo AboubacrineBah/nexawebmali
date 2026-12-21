@@ -27,15 +27,30 @@ export default function Home({ lang = 'fr' }) {
       </section>
       <div className="bg-white border-bottom py-3">
         <div className="container d-flex flex-wrap gap-2 justify-content-center">
-          {['WordPress','React','PHP','HTML5','CSS3','Bootstrap','Laravel'].map((t) => (
+          {['WordPress', 'React', 'PHP', 'HTML5', 'CSS3', 'Bootstrap', 'Laravel'].map((t) => (
             <span key={t} className="badge text-bg-light border me-1">{t}</span>
           ))}
         </div>
       </div>
       <section className="py-5 nx-alt">
         <div className="container">
-          <h2>{t('app.home.positioningTitle')}</h2>
-          <p className="nx-muted mb-4">{t('app.home.positioningText')}</p>
+          <h2 className="mb-4">Pourquoi NexaWeb MALI ?</h2>
+
+          <div className="row g-4">
+            {t('app.home.valueCards', { returnObjects: true }).map((card) => (
+              <div className="col-12 col-md-4" key={card.title}>
+                <article
+                  className="nx-card h-100 p-4"
+                  style={{ borderTop: '3px solid #C99A2E' }}
+                >
+                  <h3 className="h5" style={{ color: '#16213C' }}>
+                    {card.title}
+                  </h3>
+                  <p className="nx-muted mb-0">{card.text}</p>
+                </article>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
       <section className="py-5">

@@ -72,6 +72,20 @@
     "eyebrow": "Agence web · Bamako, Mali",
     "hero": "Le digital malien, pensé pour le monde.",
     "intro": "NexaWeb MALI crée des sites vitrines, boutiques en ligne et applications métiers pour les entreprises au Mali et en Afrique de l’Ouest. Nous vous accompagnons de la conception à la maintenance.",
+    "valueCards": [
+      {
+        "title": "Une expertise adaptée",
+        "text": "Des solutions web adaptées aux besoins des entreprises au Mali et en Afrique de l’Ouest."
+      },
+      {
+        "title": "Des résultats concrets",
+        "text": "Des sites et applications conçus pour faciliter vos ventes, vos échanges et votre gestion."
+      },
+      {
+        "title": "Un suivi durable",
+        "text": "Un accompagnement après la mise en ligne pour maintenir et faire évoluer vos outils."
+      }
+    ],
     "quote": "Demander un devis",
     "viewProjects": "Voir nos réalisations",
     "positioningTitle": "Entre l’agence premium et le low-cost qui déçoit, il y a NexaWeb Mali.",
