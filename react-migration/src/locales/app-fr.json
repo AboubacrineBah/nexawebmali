@@ -54,8 +54,22 @@
         "description": "Découvrez NexaWeb Mali, son fondateur, sa vision et ses engagements pour le développement web au Mali."
       },
       "contact": {
-        "title": "Demander un devis web | NexaWeb Mali",
-        "description": "Présentez votre projet à NexaWeb Mali et obtenez un devis pour votre site ou application."
+        "title": "Demander un devis",
+        "subtitle": "Présentez votre projet à NexaWeb MALI. Nous étudierons votre demande et vous répondrons dès que possible.",
+        "projectType": "Quel est votre besoin ?",
+        "description": "Décrivez votre projet",
+        "delay": "Délai souhaité",
+        "budget": "Budget estimé",
+        "budgetPlaceholder": "Exemple : 250 000 FCFA",
+        "name": "Votre nom complet",
+        "email": "Votre adresse e-mail",
+        "phone": "Votre numéro de téléphone",
+        "company": "Nom de votre entreprise (facultatif)",
+        "submit": "Envoyer ma demande de devis",
+        "submitting": "Envoi en cours…",
+        "success": "Merci ! Votre demande de devis a bien été envoyée à NexaWeb MALI.",
+        "submitError": "Votre demande n’a pas pu être envoyée. Réessayez ou contactez-nous sur WhatsApp.",
+        "writeWhatsApp": "Discuter sur WhatsApp"
       },
       "legal": {
         "title": "Mentions légales | NexaWeb Mali",

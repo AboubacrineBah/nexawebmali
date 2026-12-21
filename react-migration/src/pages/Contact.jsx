@@ -105,82 +105,102 @@ export default function Contact({ lang = 'fr' }) {
       <div className="container py-5">
         <div className="row g-4">
           <div className="col-lg-7">
-        {!sent ? (
-          <form
-            name="contact"
-            method="POST"
-            data-netlify="true"
-            netlify-honeypot="website"
-            onSubmit={onSubmit}
-            className="mt-4"
-            noValidate
-            aria-busy={submitting}
-          >
-            <input type="hidden" name="form-name" value="contact" />
-            <input type="text" name="website" value={form.website} onChange={onChange} style={{ display: 'none' }} tabIndex={-1} autoComplete="off" aria-hidden="true" />
-            <p className="text-muted">{t('app.contact.stepProgress', { current: step + 1, total: steps.length, step: steps[step] })}</p>
-            <div hidden={step !== 0}>
-              <div className="mb-3">
-                <label className="form-label" htmlFor="type">{t('app.contact.projectType')}</label>
-                <select id="type" name="type" className="form-select" required value={form.type} onChange={onChange}>
-                  <option value="">{t('app.contact.choose')}</option>
-                  <option value="site">{t('app.contact.types.site')}</option>
-                  <option value="app">{t('app.contact.types.app')}</option>
-                </select>
-                {validated && !form.type && <div className="text-danger small">{t('app.contact.required')}</div>}
-              </div>
-            </div>
-            <div hidden={step !== 1}>
-              <div className="mb-3">
-                <label className="form-label" htmlFor="message">{t('app.contact.description')}</label>
-                <textarea id="message" name="message" className="form-control" required maxLength="1500" value={form.message} onChange={onChange}></textarea>
-                {validated && !form.message.trim() && <div className="text-danger small">{t('app.contact.required')}</div>}
-              </div>
-              <div className="mb-3">
-                <label className="form-label" htmlFor="delai">{t('app.contact.delay')}</label>
-                <input id="delai" name="delai" className="form-control" maxLength="100" value={form.delai} onChange={onChange} />
-              </div>
-              <div className="mb-3">
-                <label className="form-label" htmlFor="budget">{t('app.contact.budget')}</label>
-                <input id="budget" name="budget" className="form-control" maxLength="100" value={form.budget} onChange={onChange} placeholder={t('app.contact.budgetPlaceholder')} />
-              </div>
-            </div>
-            <div hidden={step !== 2}>
-              <div className="mb-3">
-                <label className="form-label" htmlFor="nom">{t('app.contact.name')}</label>
-                <input id="nom" name="nom" className="form-control" required maxLength="100" value={form.nom} onChange={onChange} />
-                {validated && !form.nom.trim() && <div className="text-danger small">{t('app.contact.required')}</div>}
-              </div>
-              <div className="mb-3">
-                <label className="form-label" htmlFor="email">{t('app.contact.email')}</label>
-                <input id="email" name="email" type="email" className="form-control" required maxLength="254" value={form.email} onChange={onChange} aria-invalid={validated && !isValidEmail(form.email)} />
-                {validated && !form.email.trim() && <div className="text-danger small">{t('app.contact.required')}</div>}
-                {validated && form.email.trim() && !isValidEmail(form.email) && <div className="text-danger small">{t('app.contact.invalidEmail')}</div>}
-              </div>
-              <div className="mb-3">
-                <label className="form-label" htmlFor="tel">{t('app.contact.phone')}</label>
-                <input id="tel" name="tel" className="form-control" maxLength="30" value={form.tel} onChange={onChange} />
-              </div>
-              <div className="mb-3">
-                <label className="form-label" htmlFor="entreprise">{t('app.contact.company')}</label>
-                <input id="entreprise" name="entreprise" className="form-control" maxLength="150" value={form.entreprise} onChange={onChange} />
-              </div>
-            </div>
-            {submitError && <p className="text-danger" role="alert">{t('app.contact.submitError')}</p>}
-            <div className="d-flex gap-2">
-              {step > 0 && <button type="button" className="btn btn-secondary" onClick={back}>{t('app.contact.back')}</button>}
-              {step < steps.length - 1 && <button type="button" className="btn btn-nx" onClick={next}>{t('app.contact.next')}</button>}
-              {step === steps.length - 1 && <button type="submit" className="btn btn-nx" disabled={submitting}>{submitting ? t('app.contact.submitting') : t('app.contact.submit')}</button>}
-            </div>
-          </form>
-        ) : (
-          <div className="mt-4" role="status">
-            <p>{t('app.contact.success')}</p>
-            <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-success">
-              <i className="bi bi-whatsapp me-2"></i>{t('app.contact.writeWhatsApp')}
+            <a
+              className="btn btn-outline-success mb-3"
+              href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(
+                'Bonjour NexaWeb MALI, je souhaite demander un devis.'
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i className="bi bi-whatsapp me-2" aria-hidden="true"></i>
+              {t('app.contact.writeWhatsApp')}
             </a>
-          </div>
-        )}
+            {!sent ? (
+              <form
+                name="contact"
+                method="POST"
+                data-netlify="true"
+                netlify-honeypot="website"
+                onSubmit={onSubmit}
+                className="mt-4"
+                noValidate
+                aria-busy={submitting}
+              >
+                <input type="hidden" name="form-name" value="contact" />
+                <input type="text" name="website" value={form.website} onChange={onChange} style={{ display: 'none' }} tabIndex={-1} autoComplete="off" aria-hidden="true" />
+                <p className="text-muted">{t('app.contact.stepProgress', { current: step + 1, total: steps.length, step: steps[step] })}</p>
+                <div hidden={step !== 0}>
+                  <div className="mb-3">
+                    <label className="form-label" htmlFor="type">{t('app.contact.projectType')}</label>
+                    <select id="type" name="type" className="form-select" required value={form.type} onChange={onChange}>
+                      <option value="">{t('app.contact.choose')}</option>
+                      <option value="site">{t('app.contact.types.site')}</option>
+                      <option value="app">{t('app.contact.types.app')}</option>
+                    </select>
+                    {validated && !form.type && <div className="text-danger small">{t('app.contact.required')}</div>}
+                  </div>
+                </div>
+                <div hidden={step !== 1}>
+                  <div className="mb-3">
+                    <label className="form-label" htmlFor="message">{t('app.contact.description')}</label>
+                    <textarea id="message" name="message" className="form-control" required maxLength="1500" value={form.message} onChange={onChange}></textarea>
+                    {validated && !form.message.trim() && <div className="text-danger small">{t('app.contact.required')}</div>}
+                  </div>
+                  <div className="mb-3">
+                    <label className="form-label" htmlFor="delai">{t('app.contact.delay')}</label>
+                    <input id="delai" name="delai" className="form-control" maxLength="100" value={form.delai} onChange={onChange} />
+                  </div>
+                  <div className="mb-3">
+                    <label className="form-label" htmlFor="budget">{t('app.contact.budget')}</label>
+                    <input id="budget" name="budget" className="form-control" maxLength="100" value={form.budget} onChange={onChange} placeholder={t('app.contact.budgetPlaceholder')} />
+                  </div>
+                </div>
+                <div hidden={step !== 2}>
+                  <div className="mb-3">
+                    <label className="form-label" htmlFor="nom">{t('app.contact.name')}</label>
+                    <input id="nom" name="nom" className="form-control" required maxLength="100" value={form.nom} onChange={onChange} />
+                    {validated && !form.nom.trim() && <div className="text-danger small">{t('app.contact.required')}</div>}
+                  </div>
+                  <div className="mb-3">
+                    <label className="form-label" htmlFor="email">{t('app.contact.email')}</label>
+                    <input id="email" name="email" type="email" className="form-control" required maxLength="254" value={form.email} onChange={onChange} aria-invalid={validated && !isValidEmail(form.email)} />
+                    {validated && !form.email.trim() && <div className="text-danger small">{t('app.contact.required')}</div>}
+                    {validated && form.email.trim() && !isValidEmail(form.email) && <div className="text-danger small">{t('app.contact.invalidEmail')}</div>}
+                  </div>
+                  <div className="mb-3">
+                    <label className="form-label" htmlFor="tel">{t('app.contact.phone')}</label>
+                    <input id="tel" name="tel" className="form-control" maxLength="30" value={form.tel} onChange={onChange} />
+                  </div>
+                  <div className="mb-3">
+                    <label className="form-label" htmlFor="entreprise">{t('app.contact.company')}</label>
+                    <input id="entreprise" name="entreprise" className="form-control" maxLength="150" value={form.entreprise} onChange={onChange} />
+                  </div>
+                </div>
+                {submitError && <p className="text-danger" role="alert">{t('app.contact.submitError')}</p>}
+                <div className="d-flex gap-2">
+                  {step > 0 && <button type="button" className="btn btn-secondary" onClick={back}>{t('app.contact.back')}</button>}
+                  {step < steps.length - 1 && <button type="button" className="btn btn-nx" onClick={next}>{t('app.contact.next')}</button>}
+                  {step === steps.length - 1 && <button
+                    type="submit"
+                    className="btn text-white"
+                    style={{ backgroundColor: '#3E8E63' }}
+                    disabled={submitting}
+                  >
+                    {submitting
+                      ? t('app.contact.submitting')
+                      : t('app.contact.submit')}
+                  </button>}
+                </div>
+              </form>
+            ) : (
+              <div className="mt-4" role="status">
+                <p>{t('app.contact.success')}</p>
+                <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-success">
+                  <i className="bi bi-whatsapp me-2"></i>{t('app.contact.writeWhatsApp')}
+                </a>
+              </div>
+            )}
           </div>
           <div className="col-lg-5">
             <div className="nx-card p-4">
