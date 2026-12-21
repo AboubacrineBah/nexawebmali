@@ -19,8 +19,24 @@ export default function Home({ lang = 'fr' }) {
             <h1>{t('app.home.hero')}</h1>
             <p className="lead nx-muted my-4">{t('app.home.intro')}</p>
             <div className="d-grid d-sm-flex gap-2">
-              <Link className="btn btn-nx btn-lg" to={`${prefix}/contact`}>{t('app.home.quote')}</Link>
-              <Link className="btn btn-outline-light btn-lg" to={`${prefix}/realisations`}>{t('app.home.viewProjects')}</Link>
+              <Link
+                className="btn btn-nx btn-lg"
+                to={`${prefix}/contact`}
+              >
+                {t('app.home.quote')}
+              </Link>
+
+              <a
+                className="btn btn-outline-light btn-lg"
+                href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(
+                  'Bonjour NexaWeb MALI, je souhaite discuter de mon projet.'
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i className="bi bi-whatsapp me-2" aria-hidden="true"></i>
+                {t('app.home.whatsapp')}
+              </a>
             </div>
           </div>
         </div>
