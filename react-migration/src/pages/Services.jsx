@@ -23,49 +23,52 @@ export default function Services({ lang = 'fr' }) {
           <p className="lead nx-muted">{t('app.services.subtitle')}</p>
         </div>
       </section>
-      <section className="py-5">
+      <section className="py-5 nx-alt">
         <div className="container">
-          <div className="row g-4 mb-5" id="build">
-            <div className="col-lg-5">
-              <div className="nx-ico mb-3" aria-hidden="true">/</div>
-              <h2>{poles.build.title}</h2>
-              <p>{poles.build.intro}</p>
-            </div>
-            <div className="col-lg-7">
-              <ul className="list-group">
-                {renderItems(poles.build.items)}
-              </ul>
-              <Link className="btn btn-nx mt-2" to={`${prefix}/contact`}>{t('app.services.quote')}</Link>
-            </div>
+          <h2 className="mb-4">
+            {t('app.services.comparison.title')}
+          </h2>
+
+          <div className="table-responsive">
+            <table className="table table-bordered align-middle bg-white">
+              <thead style={{ backgroundColor: '#16213C', color: '#FFFFFF' }}>
+                <tr>
+                  <th scope="col" style={{ backgroundColor: '#16213C', color: '#FFFFFF' }}>
+                    {t('app.services.comparison.pole')}
+                  </th>
+                  <th scope="col" style={{ backgroundColor: '#16213C', color: '#FFFFFF' }}>
+                    {t('app.services.comparison.offer')}
+                  </th>
+                  <th scope="col" style={{ backgroundColor: '#16213C', color: '#FFFFFF' }}>
+                    {t('app.services.comparison.price')}
+                  </th>
+                </tr>
+              </thead>
+
+              <tbody>
+                {t('app.services.comparison.rows', { returnObjects: true })
+                  .map((row) => (
+                    <tr key={row.id}>
+                      <th scope="row">
+                        <a href={`#${row.id}`} style={{ color: '#16213C' }}>
+                          {row.name}
+                        </a>
+                      </th>
+                      <td>{row.offer}</td>
+                      <td className="fw-semibold">{row.price}</td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
           </div>
-          <hr />
-          <div className="row g-4 mb-5" id="advanced">
-            <div className="col-lg-7">
-              <ul className="list-group">
-                {renderItems(poles.advanced.items)}
-              </ul>
-              <Link className="btn btn-nx mt-2" to={`${prefix}/contact`}>{t('app.services.quote')}</Link>
-            </div>
-            <div className="col-lg-5">
-              <div className="nx-ico mb-3" aria-hidden="true">{'{ }'}</div>
-              <h2>{poles.advanced.title}</h2>
-              <p>{poles.advanced.intro}</p>
-            </div>
-          </div>
-          <hr />
-          <div className="row g-4 mb-5" id="run">
-            <div className="col-lg-5">
-              <div className="nx-ico mb-3" aria-hidden="true">↻</div>
-              <h2>{poles.run.title}</h2>
-              <p>{poles.run.intro}</p>
-            </div>
-            <div className="col-lg-7">
-              <ul className="list-group">
-                {renderItems(poles.run.items)}
-              </ul>
-              <Link className="btn btn-nx mt-2" to={`${prefix}/contact`}>{t('app.services.quote')}</Link>
-            </div>
-          </div>
+
+          <Link
+            className="btn text-white mt-3"
+            style={{ backgroundColor: '#3E8E63' }}
+            to={`${prefix}/contact`}
+          >
+            {t('app.services.quote')}
+          </Link>
         </div>
       </section>
     </Layout>

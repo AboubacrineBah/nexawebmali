@@ -111,6 +111,33 @@
   "services": {
     "title": "Services",
     "subtitle": "Trois pôles, une même exigence de qualité.",
+    "comparison": {
+      "title": "Nos trois pôles",
+      "pole": "Pôle",
+      "offer": "Prestations",
+      "price": "Tarif",
+      "quote": "Sur devis",
+      "rows": [
+        {
+          "id": "build",
+          "name": "BUILD",
+          "offer": "Sites vitrines et boutiques en ligne WordPress et WooCommerce.",
+          "price": "Sur devis"
+        },
+        {
+          "id": "advanced",
+          "name": "ADVANCED",
+          "offer": "Applications métiers sur mesure avec Laravel, React et PWA.",
+          "price": "Sur devis"
+        },
+        {
+          "id": "run",
+          "name": "RUN",
+          "offer": "Maintenance, sauvegardes et suivi des sites et applications.",
+          "price": "25 000 à 75 000 FCFA/mois"
+        }
+      ]
+    },
     "quote": "Demander un devis",
     "poles": {
       "build": {
