@@ -2,7 +2,9 @@
   "a11y": {
     "skipToContent": "Aller au contenu"
   },
-  "common": { "loading": "Chargement…" },
+  "common": {
+    "loading": "Chargement…"
+  },
   "nav": {
     "label": "Navigation principale",
     "home": "NexaWeb Mali, accueil",
@@ -67,11 +69,11 @@
     "projectTitle": "{{title}} | Réalisations NexaWeb Mali"
   },
   "home": {
-    "eyebrow": "Développeur web · Bamako, Mali",
+    "eyebrow": "Agence web · Bamako, Mali",
     "hero": "Le digital malien, pensé pour le monde.",
-    "intro": "Sites WordPress, boutiques en ligne et applications React : des solutions web robustes, esthétiques et évolutives pour les entreprises, entrepreneurs et organisations.",
+    "intro": "NexaWeb MALI crée des sites vitrines, boutiques en ligne et applications métiers pour les entreprises au Mali et en Afrique de l’Ouest. Nous vous accompagnons de la conception à la maintenance.",
     "quote": "Demander un devis",
-    "viewProjects": "Voir les réalisations",
+    "viewProjects": "Voir nos réalisations",
     "positioningTitle": "Entre l’agence premium et le low-cost qui déçoit, il y a NexaWeb Mali.",
     "positioningText": "L’offre locale se partage souvent entre des agences aux tarifs très élevés et des prestations peu fiables à bas prix. NexaWeb Mali propose une autre voie : un studio de développement agile, des coûts annoncés clairement et une double maîtrise de WordPress et de React/PHP pour livrer des plateformes solides, lisibles et performantes.",
     "polesTitle": "Trois pôles, une même exigence de qualité",
@@ -101,37 +103,94 @@
         "title": "Pôle BUILD — Créer des sites qui convertissent",
         "intro": "Sites vitrines et boutiques en ligne WordPress, rapides, clairs et faciles à gérer.",
         "items": [
-          { "heading": "Sites WordPress professionnels", "text": "Une vitrine soignée pour présenter votre activité, vos produits et vos coordonnées." },
-          { "heading": "E-commerce", "text": "Une boutique en ligne pour vendre au-delà de Bamako, avec un catalogue simple à gérer." },
-          { "heading": "Interfaces responsive", "text": "Des pages qui s’adaptent à tous les écrans, du téléphone au grand écran." },
-          { "heading": "Idéal pour", "text": "Commerçants, artisans, entreprises de services, associations." },
-          { "heading": "Technologies", "text": "WordPress · WooCommerce · HTML5 · CSS3 · Bootstrap · Laravel." },
-          { "heading": "Tarifs", "text": "sur cahier des charges." }
+          {
+            "heading": "Sites WordPress professionnels",
+            "text": "Une vitrine soignée pour présenter votre activité, vos produits et vos coordonnées."
+          },
+          {
+            "heading": "E-commerce",
+            "text": "Une boutique en ligne pour vendre au-delà de Bamako, avec un catalogue simple à gérer."
+          },
+          {
+            "heading": "Interfaces responsive",
+            "text": "Des pages qui s’adaptent à tous les écrans, du téléphone au grand écran."
+          },
+          {
+            "heading": "Idéal pour",
+            "text": "Commerçants, artisans, entreprises de services, associations."
+          },
+          {
+            "heading": "Technologies",
+            "text": "WordPress · WooCommerce · HTML5 · CSS3 · Bootstrap · Laravel."
+          },
+          {
+            "heading": "Tarifs",
+            "text": "sur cahier des charges."
+          }
         ]
       },
       "advanced": {
         "title": "Pôle ADVANCED — Concevoir des applications sur mesure",
         "intro": "Quand un modèle ne suffit plus : applications métiers, interfaces interactives et intégrations pensées pour votre organisation. Nous construisons l’interface avec React et la partie serveur avec PHP.",
         "items": [
-          { "heading": "Applications web React", "text": "Des applications monopages rapides et interactives." },
-          { "heading": "Développement front-end", "text": "Des interfaces claires, accessibles et fidèles à votre identité." },
-          { "heading": "Développement back-end PHP", "text": "Bases de données, logique métier et extensions sur mesure." },
-          { "heading": "API et intégrations", "text": "Relier votre site ou votre application à vos autres outils." },
-          { "heading": "Solutions web sur mesure", "text": "Un besoin spécifique ? Nous étudions et chiffrons une solution dédiée." },
-          { "heading": "Idéal pour", "text": "Startups, porteurs de projets, agences et entreprises ayant un besoin spécifique." },
-          { "heading": "Technologies", "text": "React · JavaScript · PHP · MySQL · Laravel." },
-          { "heading": "Tarifs", "text": "Au taux journalier ou sur cahier des charges." }
+          {
+            "heading": "Applications web React",
+            "text": "Des applications monopages rapides et interactives."
+          },
+          {
+            "heading": "Développement front-end",
+            "text": "Des interfaces claires, accessibles et fidèles à votre identité."
+          },
+          {
+            "heading": "Développement back-end PHP",
+            "text": "Bases de données, logique métier et extensions sur mesure."
+          },
+          {
+            "heading": "API et intégrations",
+            "text": "Relier votre site ou votre application à vos autres outils."
+          },
+          {
+            "heading": "Solutions web sur mesure",
+            "text": "Un besoin spécifique ? Nous étudions et chiffrons une solution dédiée."
+          },
+          {
+            "heading": "Idéal pour",
+            "text": "Startups, porteurs de projets, agences et entreprises ayant un besoin spécifique."
+          },
+          {
+            "heading": "Technologies",
+            "text": "React · JavaScript · PHP · MySQL · Laravel."
+          },
+          {
+            "heading": "Tarifs",
+            "text": "Au taux journalier ou sur cahier des charges."
+          }
         ]
       },
       "run": {
         "title": "Pôle RUN — Garder votre site rapide et sûr",
         "intro": "Un site en ligne demande un suivi : mises à jour, sauvegardes, sécurité, vitesse. Avec un abonnement mensuel, vous avez un interlocuteur en cas de problème et l’esprit libre.",
         "items": [
-          { "heading": "Maintenance et sécurité WordPress", "text": "Mises à jour, sauvegardes, sécurité et dépannage." },
-          { "heading": "Optimisation des performances", "text": "Audit de vitesse et réglages pour des pages qui se chargent plus vite." },
-          { "heading": "Idéal pour", "text": "Entreprises qui ont déjà un site web, veulent le fiabiliser et le sécuriser." },
-          { "heading": "Technologies", "text": "WordPress · PHP · MySQL." },
-          { "heading": "Tarifs", "text": "Abonnement mensuel : au taux journalier. Dépannage ponctuel et audits : facturés au taux journalier ou à l’heure." }
+          {
+            "heading": "Maintenance et sécurité WordPress",
+            "text": "Mises à jour, sauvegardes, sécurité et dépannage."
+          },
+          {
+            "heading": "Optimisation des performances",
+            "text": "Audit de vitesse et réglages pour des pages qui se chargent plus vite."
+          },
+          {
+            "heading": "Idéal pour",
+            "text": "Entreprises qui ont déjà un site web, veulent le fiabiliser et le sécuriser."
+          },
+          {
+            "heading": "Technologies",
+            "text": "WordPress · PHP · MySQL."
+          },
+          {
+            "heading": "Tarifs",
+            "text": "Abonnement mensuel : au taux journalier. Dépannage ponctuel et audits : facturés au taux journalier ou à l’heure."
+          }
         ]
       }
     }
@@ -149,10 +208,22 @@
     "mission": "Devenir une référence de l’ingénierie web en Afrique de l’Ouest et démontrer la compétitivité mondiale des talents maliens. Démocratiser l’accès aux technologies de pointe pour les PME et les startups locales.",
     "valuesTitle": "Nos valeurs",
     "values": [
-      { "title": "Excellence technique", "text": "Nous appliquons les meilleures pratiques de programmation : un code propre, des sites rapides, la sécurité et l’accessibilité pensées dès la conception." },
-      { "title": "Transparence", "text": "Vous connaissez les coûts et les délais avant le début du projet, et vous êtes tenu informé à chaque étape." },
-      { "title": "Agilité", "text": "Nous nous adaptons rapidement aux évolutions technologiques et aux évolutions de votre besoin en cours de route." },
-      { "title": "Impact", "text": "Chaque interface est pensée pour servir vos objectifs : plus de visibilité, plus de contacts, plus de ventes." }
+      {
+        "title": "Excellence technique",
+        "text": "Nous appliquons les meilleures pratiques de programmation : un code propre, des sites rapides, la sécurité et l’accessibilité pensées dès la conception."
+      },
+      {
+        "title": "Transparence",
+        "text": "Vous connaissez les coûts et les délais avant le début du projet, et vous êtes tenu informé à chaque étape."
+      },
+      {
+        "title": "Agilité",
+        "text": "Nous nous adaptons rapidement aux évolutions technologiques et aux évolutions de votre besoin en cours de route."
+      },
+      {
+        "title": "Impact",
+        "text": "Chaque interface est pensée pour servir vos objectifs : plus de visibilité, plus de contacts, plus de ventes."
+      }
     ],
     "founderImageAlt": "M. BAH Aboubacrine — Fondateur et développeur web full-stack",
     "portfolio": "Découvrir mon portfolio",
@@ -162,11 +233,18 @@
   "contact": {
     "title": "Contact & devis",
     "subtitle": "Parlons de votre projet.",
-    "steps": ["Votre projet", "Votre besoin", "Vos coordonnées"],
+    "steps": [
+      "Votre projet",
+      "Votre besoin",
+      "Vos coordonnées"
+    ],
     "stepProgress": "Étape {{current}} sur {{total}} : {{step}}",
     "projectType": "Type de projet",
     "choose": "Choisir…",
-    "types": { "site": "Site vitrine", "app": "Application web" },
+    "types": {
+      "site": "Site vitrine",
+      "app": "Application web"
+    },
     "description": "Description",
     "delay": "Délai souhaité",
     "budget": "Budget indicatif",
@@ -208,20 +286,53 @@
     "privacy": "Lire la politique de confidentialité"
   },
   "legal": {
-    "titles": { "mentions": "Mentions légales", "privacy": "Confidentialité" },
+    "titles": {
+      "mentions": "Mentions légales",
+      "privacy": "Confidentialité"
+    },
     "mentions": [
-      { "title": "Éditeur", "text": "NexaWeb Mali, M. BAH Aboubacrine, Bamako, Mali." },
-      { "title": "Hébergeur", "text": "Netlify" },
-      { "title": "Lien du site web", "text": "www.nexawebmali.com" },
-      { "title": "Propriété intellectuelle", "text": "Les textes, visuels, logos et le code de ce site sont la propriété de NexaWeb Mali, sauf mention contraire. Toute reproduction sans autorisation écrite est interdite. Les projets présentés dans la page Réalisations appartiennent à leurs propriétaires respectifs et sont montrés avec leur accord." },
-      { "title": "Responsabilité", "text": "NexaWeb Mali s’efforce de fournir des informations exactes et à jour, sans garantie d’exhaustivité. Les liens vers des sites tiers sont fournis à titre d’information." },
-      { "title": "Crédits", "text": "Conception et développement : NexaWeb Mali. Polices et icônes : FontAwesome et Bootstrap." }
+      {
+        "title": "Éditeur",
+        "text": "NexaWeb Mali, M. BAH Aboubacrine, Bamako, Mali."
+      },
+      {
+        "title": "Hébergeur",
+        "text": "Netlify"
+      },
+      {
+        "title": "Lien du site web",
+        "text": "www.nexawebmali.com"
+      },
+      {
+        "title": "Propriété intellectuelle",
+        "text": "Les textes, visuels, logos et le code de ce site sont la propriété de NexaWeb Mali, sauf mention contraire. Toute reproduction sans autorisation écrite est interdite. Les projets présentés dans la page Réalisations appartiennent à leurs propriétaires respectifs et sont montrés avec leur accord."
+      },
+      {
+        "title": "Responsabilité",
+        "text": "NexaWeb Mali s’efforce de fournir des informations exactes et à jour, sans garantie d’exhaustivité. Les liens vers des sites tiers sont fournis à titre d’information."
+      },
+      {
+        "title": "Crédits",
+        "text": "Conception et développement : NexaWeb Mali. Polices et icônes : FontAwesome et Bootstrap."
+      }
     ],
     "privacy": [
-      { "title": "Données collectées", "text": "Le formulaire de devis collecte votre nom, e-mail, téléphone/WhatsApp, type de projet, délai, budget et description. Les demandes sont traitées par Netlify Forms, notre prestataire, puis transmises à NexaWeb Mali pour répondre à votre demande." },
-      { "title": "Usage et conservation", "text": "Les données sont conservées le temps nécessaire au traitement de votre demande et à la relation commerciale. Elles ne sont pas vendues ni partagées avec des tiers autres que Netlify, notre prestataire d’hébergement et de traitement des formulaires." },
-      { "title": "Vos droits", "text": "Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à aboubacrinebah@nexawebmali.com." },
-      { "title": "Cookies et mesure d’audience", "text": "Google Analytics 4 n’est chargé que si vous acceptez les cookies de mesure d’audience. Lorsqu’il est activé, Google reçoit les pages consultées, des données techniques et des statistiques d’utilisation. La mesure utilise une adresse IP anonymisée. Votre choix est enregistré dans le stockage local de votre navigateur pour ne pas vous redemander à chaque visite. Vous pouvez retirer votre consentement à tout moment avec « Gérer les cookies ». Sans consentement, aucun cookie de suivi Google n’est chargé." }
+      {
+        "title": "Données collectées",
+        "text": "Le formulaire de devis collecte votre nom, e-mail, téléphone/WhatsApp, type de projet, délai, budget et description. Les demandes sont traitées par Netlify Forms, notre prestataire, puis transmises à NexaWeb Mali pour répondre à votre demande."
+      },
+      {
+        "title": "Usage et conservation",
+        "text": "Les données sont conservées le temps nécessaire au traitement de votre demande et à la relation commerciale. Elles ne sont pas vendues ni partagées avec des tiers autres que Netlify, notre prestataire d’hébergement et de traitement des formulaires."
+      },
+      {
+        "title": "Vos droits",
+        "text": "Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à aboubacrinebah@nexawebmali.com."
+      },
+      {
+        "title": "Cookies et mesure d’audience",
+        "text": "Google Analytics 4 n’est chargé que si vous acceptez les cookies de mesure d’audience. Lorsqu’il est activé, Google reçoit les pages consultées, des données techniques et des statistiques d’utilisation. La mesure utilise une adresse IP anonymisée. Votre choix est enregistré dans le stockage local de votre navigateur pour ne pas vous redemander à chaque visite. Vous pouvez retirer votre consentement à tout moment avec « Gérer les cookies ». Sans consentement, aucun cookie de suivi Google n’est chargé."
+      }
     ],
     "stackTitle": "Stack technologique",
     "stackDescription": "React, Vite, Bootstrap 5, JavaScript (ES6+), Vitest, React Router, i18next, Sass.",
@@ -265,7 +376,12 @@
     "category": "Catégorie",
     "technologies": "Technologies",
     "slide": "Diapositive {{current}} sur {{total}}",
-    "sectionTitles": ["Contexte", "Défis", "Solutions", "Résultats"]
+    "sectionTitles": [
+      "Contexte",
+      "Défis",
+      "Solutions",
+      "Résultats"
+    ]
   },
   "notFound": {
     "message": "Page introuvable.",
