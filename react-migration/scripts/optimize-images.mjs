@@ -57,7 +57,7 @@ for (const file of files) {
       console.warn(`Skipped image: ${file} (${error.code || error.message})`);
     }
   } catch (error) {
-    await rm(temporaryFile, { force: true }).catch(() => {});
+    await rm(temporaryFile, { force: true }).catch(() => { });
     skippedCount += 1;
     console.warn(`Skipped image: ${file} (${error.code || error.message})`);
   }
